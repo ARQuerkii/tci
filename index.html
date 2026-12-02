@@ -6,6 +6,8 @@
   <title>Landscape Architect Gold Coast | Terrene Craft International (TCI)</title>
   <meta name="description" content="Gold Coast landscape architect and landscape project manager. Sustainable, bespoke landscape design for residences, estates, roof gardens, green walls and urban spaces since 1998." />
   <link rel="canonical" href="https://www.tci.land/" />
+  <!-- DRAFT: remove this noindex line before the site goes live on tci.land -->
+  <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#ffffff" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Terrene Craft International" />
@@ -82,6 +84,18 @@
     .logo-live .logo-seg { stroke-dasharray: 1; }
     @keyframes tci-draw { to { stroke-dashoffset: 0; } }
 
+    /* Load sequence: after the logo draws, the headline words rise out of a mask,
+       then the slogan, H1 line and header fade in */
+    .rise {
+      display: inline-block;
+      transform: translateY(110%);
+      animation: tci-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+      animation-delay: calc(1.25s + var(--w) * 0.12s);
+    }
+    .load-fade { opacity: 0; animation: tci-fade 0.8s ease forwards; animation-delay: var(--t); }
+    @keyframes tci-rise { to { transform: none; } }
+    @keyframes tci-fade { to { opacity: 1; } }
+
     /* Desktop scroll intro: words start clustered as one line, then split into columns */
     .intro-anim [data-word] { will-change: transform; }
     .intro-anim [data-body] { will-change: opacity, transform; }
@@ -102,6 +116,7 @@
 
     @media (prefers-reduced-motion: reduce) {
       .logo-draw .logo-seg { animation: none; stroke-dashoffset: 0; }
+      .rise, .load-fade { animation: none; transform: none; opacity: 1; }
       .js [data-reveal], .js [data-reveal]:not(.is-in) .grow { opacity: 1; transform: none; transition: none; }
     }
   </style>
@@ -110,7 +125,7 @@
 <body id="top" class="bg-white font-sans text-ink antialiased motion-safe:[scroll-behavior:smooth]">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">Skip to content</a>
 
-  <header id="site-header" class="fixed inset-x-0 top-0 z-40 flex items-center justify-between gap-4 px-[max(1rem,3vw)] py-[max(0.875rem,1.1vw)] text-meta transition-[background-color,box-shadow] duration-300 [&.is-stuck]:bg-white/90 [&.is-stuck]:shadow-[0_1px_0_#e4e4e4] [&.is-stuck]:backdrop-blur">
+  <header id="site-header" style="--t:1.95s" class="load-fade fixed inset-x-0 top-0 z-40 flex items-center justify-between gap-4 px-[max(1rem,3vw)] py-[max(0.875rem,1.1vw)] text-meta transition-[background-color,box-shadow] duration-300 [&.is-stuck]:bg-white/90 [&.is-stuck]:shadow-[0_1px_0_#e4e4e4] [&.is-stuck]:backdrop-blur">
     <div class="flex items-center gap-[max(0.875rem,1.8vw)]">
       <a id="mini-logo" href="#top" aria-label="Terrene Craft International — back to top" class="opacity-0 transition-opacity">
         <svg class="block h-[1.35em] w-auto" viewBox="0 0 234 118" aria-hidden="true">
@@ -144,7 +159,7 @@
   <main id="main" tabindex="-1">
     <!-- Hero -->
     <section class="pt-[max(6.5rem,10vw)]">
-      <h1 class="px-4 text-center text-meta text-body">Landscape Architect &amp; Landscape Project Management <span class="whitespace-nowrap">— Gold Coast, Queensland</span></h1>
+      <h1 style="--t:1.8s" class="load-fade px-4 text-center text-meta text-body">Landscape Architect &amp; Landscape Project Management <span class="whitespace-nowrap">— Gold Coast, Queensland</span></h1>
       <div class="mt-[max(2rem,3.2vw)] flex justify-center">
         <svg id="logo" class="logo-draw block h-[clamp(110px,13vw,260px)] w-auto" viewBox="0 0 234 118" role="img" aria-label="TCI logo">
           <path class="logo-seg" style="--i:0" pathLength="1" stroke="#508d24" d="M0 9H40" />
@@ -167,10 +182,10 @@
 
     <!-- Terrene / Craft / International -->
     <section id="intro" aria-label="Terrene Craft International" class="relative mt-[max(2rem,2vw)] grid gap-y-12 px-[max(1rem,3vw)] lg:grid-cols-3 lg:gap-x-[3vw]">
-      <p class="intro-slogan text-center font-serif text-gloss italic text-body lg:col-span-3">The art of earth, across nations.</p>
+      <p class="intro-slogan text-center font-serif text-gloss italic text-body lg:col-span-3"><span class="load-fade" style="--t:1.65s">The art of earth, across nations.</span></p>
 
       <article>
-        <h2 class="text-hero"><span data-word class="inline-block">Terrene</span></h2>
+        <h2 class="text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:0">Terrene</span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">adj.</span><i>of earth</i></p>
           <p class="mt-[max(1rem,1.4vw)] max-w-[19em] font-serif text-lede text-body">A boutique design studio offering sustainable, integrated, bespoke landscape architectural and landscape project management services — imaginative but practical solutions that cater for each client’s use expectations and budget.</p>
@@ -186,7 +201,7 @@
       </article>
 
       <article>
-        <h2 class="text-hero"><span data-word class="inline-block">Craft</span></h2>
+        <h2 class="text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:1">Craft</span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">n.</span><i>art</i></p>
           <p class="mt-[max(1rem,1.4vw)] max-w-[19em] font-serif text-lede text-body">We start with the end in mind. By “reverse engineering” each design, operational and maintenance requirements, materials selection, sustainability and construction techniques are built into the total design process — bespoke solutions that are cost effective to build and manage, and aesthetic in form.</p>
@@ -200,7 +215,7 @@
       </article>
 
       <article>
-        <h2 class="text-hero"><span data-word class="inline-block">International.</span></h2>
+        <h2 class="text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:2">International.</span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">adj.</span><i>across nations</i></p>
           <p class="mt-[max(1rem,1.4vw)] max-w-[19em] font-serif text-lede text-body">Established in 1998 and based on the Gold Coast since 2017, our practice is built on lessons learned across project work in Australia, China, Nepal, Korea, Vietnam, Bahrain and Qatar.</p>
