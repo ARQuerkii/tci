@@ -15,7 +15,7 @@ TCI manages landscape works from tender to handover and designs landscapes that 
 
 ## Projects
 
-- [Project portfolio](https://www.tci.land/portfolio.html): 42 projects in Australia, China, Vietnam, Bahrain and Qatar, each marked as a TCI commission or one of Jeffrey Allott's contracted roles with other firms.
+- [Project portfolio](https://www.tci.land/portfolio.html): 42 projects in Australia, China, Vietnam, Bahrain and Qatar, each marked as a TCI commission or one of Jeffrey Allott's contracted roles with other firms. Each project has its own page, e.g. https://www.tci.land/project-hillsborough-green.html.
 
 ## Contact
 
