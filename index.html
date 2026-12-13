@@ -3,18 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Landscape Architect Gold Coast | Terrene Craft International (TCI)</title>
-  <meta name="description" content="Gold Coast landscape architect and landscape project manager. Sustainable, bespoke landscape design for residences, estates, roof gardens, green walls and urban spaces since 1998." />
+  <title>Landscape Architect Gold Coast | Terrene Craft International</title>
+  <meta name="description" content="Gold Coast landscape architecture and landscape project management since 1998, from tender to handover on projects of any size. Free site inspection." />
   <link rel="canonical" href="https://www.tci.land/" />
-  <!-- DRAFT: remove this noindex line before the site goes live on tci.land -->
+  <!-- DRAFT: noindex until launch. Set $live = $true in _build/build-pages.ps1 and re-run. -->
   <meta name="robots" content="noindex, nofollow" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#f7f6f2" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Terrene Craft International" />
   <meta property="og:title" content="Landscape Architect Gold Coast | Terrene Craft International" />
   <meta property="og:description" content="Sustainable, integrated, bespoke landscape architecture and landscape project management. The art of earth, across nations." />
   <meta property="og:url" content="https://www.tci.land/" />
-  <meta property="og:image" content="https://www.tci.land/images/raine-square.jpg" />
+  <meta property="og:image" content="https://www.tci.land/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Terrene Craft International – the brass tci globe" />
+  <meta property="og:locale" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 
   <script type="application/ld+json">
   {
@@ -22,15 +30,25 @@
     "@type": "ProfessionalService",
     "name": "Terrene Craft International",
     "alternateName": ["TCI", "DynamIC1 - Terrene Craft International"],
+    "legalName": "DynamIC1 - Terrene Craft International",
+    "taxID": "93 580 564 044",
     "slogan": "The art of earth, across nations.",
-    "description": "Boutique design studio offering sustainable, integrated, bespoke landscape architectural and landscape project management services.",
+    "description": "Landscape project management and general landscape architecture practice on the Gold Coast, managing landscape works from tender to handover for commercial, public, development and residential projects.",
     "url": "https://www.tci.land/",
     "image": "https://www.tci.land/images/raine-square.jpg",
+    "logo": "https://www.tci.land/images/icon-512.png",
     "telephone": "+61432043608",
     "email": "admin@tci.land",
     "foundingDate": "1998",
-    "founder": { "@type": "Person", "name": "Jeffrey Allott", "jobTitle": "Director, Landscape Architect" },
-    "address": { "@type": "PostalAddress", "addressLocality": "Gold Coast", "addressRegion": "QLD", "addressCountry": "AU" },
+    "founder": {
+      "@type": "Person",
+      "name": "Jeffrey Allott",
+      "jobTitle": "Director, Landscape Architect",
+      "image": "https://www.tci.land/images/jeffrey-allott.jpg",
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Queensland University of Technology" },
+      "knowsAbout": ["Landscape project management", "Landscape architecture", "Urban design", "Interdisciplinary design coordination", "Constructable landscape design"]
+    },
+    "address": { "@type": "PostalAddress", "addressLocality": "Gold Coast", "addressRegion": "QLD", "postalCode": "4216", "addressCountry": "AU" },
     "areaServed": ["Gold Coast", "South East Queensland", "Brisbane", "Northern New South Wales", "Australia"],
     "knowsAbout": ["Landscape architecture", "Landscape project management", "Urban landscape design", "Landscape renovations", "Green walls and green facades", "Roof gardens", "Landscape master planning", "Landscape design guidelines", "Visual impact assessments"]
   }
@@ -38,59 +56,54 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet" />
 
   <script>document.documentElement.classList.add('js');</script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Hanken Grotesk"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            serif: ['"Source Serif 4"', 'ui-serif', 'Georgia', 'serif'],
-          },
-          colors: {
-            ink: '#1f1f1f',
-            body: '#444444',
-            mute: '#9b9b9b',
-            rule: '#e4e4e4',
-          },
-          fontSize: {
-            hero: ['clamp(2.25rem, 3.5vw, 4.5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
-            display: ['clamp(1.75rem, 2.9vw, 3.75rem)', { lineHeight: '1.12', letterSpacing: '-0.015em' }],
-            stat: ['clamp(2.75rem, 6vw, 7.5rem)', { lineHeight: '1', letterSpacing: '-0.03em' }],
-            quote: ['clamp(1.25rem, 1.9vw, 2.375rem)', { lineHeight: '1.4' }],
-            gloss: ['clamp(1.125rem, 1.8vw, 2.25rem)', { lineHeight: '1.3' }],
-            lede: ['clamp(1.0625rem, 1.3vw, 1.625rem)', { lineHeight: '1.5' }],
-            card: ['clamp(1rem, 1.45vw, 1.75rem)', { lineHeight: '1.45' }],
-            'card-lg': ['clamp(1.125rem, 1.75vw, 2.125rem)', { lineHeight: '1.45' }],
-            foot: ['clamp(1.25rem, 2vw, 2.5rem)', { lineHeight: '1.45' }],
-            meta: ['clamp(0.875rem, 1.25vw, 1.5rem)', { lineHeight: '1.75' }],
-          },
-        },
-      },
-    };
-  </script>
+  <link rel="stylesheet" href="assets/tailwind.css" />
+  <link rel="stylesheet" href="assets/site.css" />
 
   <style>
-    .logo-seg { fill: none; stroke-width: 16; }
-    .logo-draw .logo-seg {
-      stroke-dasharray: 1;
-      stroke-dashoffset: 1;
-      animation: tci-draw 0.8s cubic-bezier(0.65, 0, 0.25, 1) forwards;
-      animation-delay: calc(var(--i) * 0.09s + 0.2s);
+    /* Hero globe: the brass render opens out from its centre and comes into focus,
+       then a band of light sweeps across the metal (again on hover) */
+    .logo-img {
+      animation:
+        tci-logo-open 1.5s cubic-bezier(0.65, 0, 0.35, 1) 0.2s both,
+        tci-logo-focus 1.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s both;
     }
-    .logo-live .logo-seg { stroke-dasharray: 1; }
-    @keyframes tci-draw { to { stroke-dashoffset: 0; } }
+    @keyframes tci-logo-open {
+      from { clip-path: ellipse(0% 0% at 50% 50%); }
+      to { clip-path: ellipse(71% 71% at 50% 50%); }
+    }
+    @keyframes tci-logo-focus {
+      from { opacity: 0; transform: scale(0.9) rotate(-4deg); filter: blur(10px); }
+      30% { opacity: 1; }
+      to { opacity: 1; transform: none; filter: blur(0); }
+    }
+    /* Overlay brightens the mid-tone brass but barely touches the near-white paper,
+       so the band of light only shows on the metal - no mask image needed */
+    .logo-sheen {
+      position: absolute;
+      inset: -2%;
+      pointer-events: none;
+      background: linear-gradient(110deg, transparent 38%, #fffbea 47%, #fffbea 53%, transparent 62%) no-repeat;
+      background-size: 300% 100%;
+      background-position: 100% 0;
+      mix-blend-mode: overlay;
+      opacity: 0;
+    }
+    .logo-sheen.is-on { animation: tci-sheen 1.6s cubic-bezier(0.45, 0, 0.25, 1) both; }
+    @keyframes tci-sheen {
+      from { background-position: 100% 0; opacity: 1; }
+      to { background-position: 0% 0; opacity: 1; }
+    }
 
-    /* Load sequence: after the logo draws, the headline words rise out of a mask,
+    /* Load sequence: after the logo opens, the headline words rise out of a mask,
        then the slogan, H1 line and header fade in */
     .rise {
       display: inline-block;
       transform: translateY(110%);
       animation: tci-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
-      animation-delay: calc(1.25s + var(--w) * 0.12s);
+      animation-delay: calc(1.7s + var(--w) * 0.12s);
     }
     .load-fade { opacity: 0; animation: tci-fade 0.8s ease forwards; animation-delay: var(--t); }
     @keyframes tci-rise { to { transform: none; } }
@@ -101,484 +114,866 @@
     .intro-anim [data-body] { will-change: opacity, transform; }
     .intro-anim .intro-slogan { position: absolute; left: 0; right: 0; margin: 0; }
 
-    /* Sections fade up as they enter; coloured strokes grow like the logo's */
-    .js [data-reveal] {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
-      transition-delay: var(--d, 0ms);
+    /* Dark chapters (Why TCI, Contact) arrive as an inset card with rounded corners and
+       open out to the full width of the screen; --open (0..1) is set from the scroll */
+    .chapter {
+      clip-path: inset(0 calc((1 - var(--open, 1)) * 3vw) round calc((1 - var(--open, 1)) * 2.5rem));
     }
-    .js [data-reveal].is-in { opacity: 1; transform: none; }
-    .grow { transform-origin: left; transition: transform 1.1s cubic-bezier(0.65, 0, 0.25, 1); transition-delay: calc(var(--d, 0ms) + 200ms); }
-    .js [data-reveal]:not(.is-in) .grow { transform: scaleX(0); }
 
-    summary::-webkit-details-marker { display: none; }
+    /* Why TCI: the reason you are reading is brightest and its numeral fills with brass; the pinned frame beside the list shows its project */
+    .why-num { color: transparent; -webkit-text-stroke: 1px #cdbf8c; transition: color 0.5s ease; }
+    .why-item.is-current .why-num { color: #cdbf8c; }
+    .why-media figure, .why-captions p {
+      transition: opacity 0.7s ease, transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+    .why-media figure:not(.is-current) { opacity: 0; transform: scale(1.035); }
+    .why-captions p:not(.is-current) { opacity: 0; transform: translateY(6px); }
+    .why-steps span { transition: background-color 0.5s ease; }
+    .why-steps span.is-done { background-color: #cdbf8c; }
+    @media (min-width: 1024px) {
+      .js .why-item { transition: opacity 0.5s ease; }
+      .js .why-item:not(.is-current) { opacity: 0.35; }
+      .js .why-item:not(.is-current):hover, .js .why-item:focus-within { opacity: 0.7; }
+    }
+    /* 01 Services index: the row in focus slides its colour in and nudges right */
+    .svc-link { position: relative; transition: color 0.3s ease; }
+    .svc-link::before {
+      content: ""; position: absolute; left: 0; top: -1px; height: 3px; width: 100%;
+      background: var(--c); transform: scaleX(0); transform-origin: left; transition: transform 0.5s cubic-bezier(0.65, 0, 0.25, 1);
+    }
+    .svc-name, .svc-arrow { transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1), color 0.3s ease; }
+    .svc-arrow { color: #b4b0a2; }
+    .svc-row.is-current .svc-link::before, .svc-link:focus-visible::before { transform: scaleX(1); }
+    .svc-row.is-current .svc-name { transform: translateX(0.6rem); }
+    .svc-row.is-current .svc-arrow { transform: translateX(-0.25rem); color: #24221b; }
+    .svc-link:focus-visible { outline: 2px solid #24221b; outline-offset: 4px; }
+    .svc-pane { transition: opacity 0.45s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0s; }
+    .svc-pane:not(.is-current) { opacity: 0; visibility: hidden; transform: translateY(10px); transition: opacity 0.3s ease, transform 0.6s ease, visibility 0s 0.3s; }
+    .svc-pane img { transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1); }
+    .svc-pane:not(.is-current) img { transform: scale(1.06); }
+
+    /* 02 Projects gallery */
+    .work-track { scrollbar-width: none; cursor: grab; overscroll-behavior-x: contain; }
+    .work-track::-webkit-scrollbar { display: none; }
+    .work-track.is-dragging { cursor: grabbing; scroll-snap-type: none; }
+    .work-track.is-dragging a { pointer-events: none; }
+    .work-track:focus-visible { outline: 2px solid #24221b; outline-offset: 6px; }
+    .work-btn {
+      display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 999px; border: 1px solid #24221b;
+      font-size: 1.15rem; transition: background-color 0.25s ease, color 0.25s ease, opacity 0.25s ease;
+    }
+    .work-btn:hover:not(:disabled) { background: #24221b; color: #fff; }
+    .work-btn:disabled { opacity: 0.3; cursor: default; }
+    [data-work-progress] { transition: transform 0.15s linear; }
+
+    /* 04 Process timeline: a line that draws as you scroll; dots light when it reaches them */
+    .proc-rail { position: absolute; left: 1.25rem; top: 1.25rem; bottom: 1.25rem; width: 2px; background: #d6ceb4; }
+    .proc-fill { position: absolute; inset: 0; background: #7d8462; transform: scaleY(var(--p, 0)); transform-origin: top; }
+    .proc-dot {
+      position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 999px;
+      background: #ebe5d2; border: 1.5px solid #c9c0a3; color: #8a8572;
+      font: 400 0.8rem/1 "IBM Plex Mono", ui-monospace, monospace;
+      transition: background-color 0.4s ease, border-color 0.4s ease, color 0.4s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .proc-step.is-lit .proc-dot { background: #7d8462; border-color: #7d8462; color: #fff; transform: scale(1.12); }
+    .js .proc-step > h3, .js .proc-step > p { transition: opacity 0.5s ease; }
+    .js .proc-step:not(.is-lit) > h3, .js .proc-step:not(.is-lit) > p { opacity: 0.4; }
+    @media (min-width: 768px) {
+      .proc-rail { left: 1.25rem; right: 1.25rem; top: 1.25rem; bottom: auto; width: auto; height: 2px; }
+      .proc-fill { transform: scaleX(var(--p, 0)); transform-origin: left; }
+    }
+
+    /* 05 Key person: slowly turning badge, gently drifting portrait */
+    .jeff-badge-ring { transform-origin: 100px 100px; animation: tci-turn 28s linear infinite; }
+    @keyframes tci-turn { to { transform: rotate(360deg); } }
+    .jeff-photo { transform: translateY(var(--drift, 0px)) scale(1.1); will-change: transform; }
+    .career li { position: relative; display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding: 0.55rem 0; font-size: clamp(1.0625rem, 1.3vw, 1.625rem); line-height: 1.5; color: #47443a; }
+    .career li::before { content: ""; position: absolute; left: calc(-1.75rem - 5px); top: 1.05em; width: 9px; height: 9px; border-radius: 999px; background: #f7f6f2; border: 2px solid #9c7c52; }
+    .career li:first-child::before { background: #9c7c52; }
+    .career-year { font: 400 clamp(0.8rem, 1vw, 1rem)/2 "IBM Plex Mono", ui-monospace, monospace; color: #8a8572; }
+
+    /* 06 Testimonials: cards lift slightly on hover */
+    .quote-card { transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.4s ease; }
+    .quote-card:hover { transform: translateY(-4px); }
+    .quote-card:not(.is-solid):hover { background-color: rgba(255, 255, 255, 0.09); }
+
+    /* 07 Where we work: drifting rows of place names */
+    .marquee-row { display: flex; width: max-content; animation: tci-drift 70s linear infinite; }
+    .marquee-row.is-reverse { animation-direction: reverse; animation-duration: 80s; }
+    .marquee:hover .marquee-row { animation-play-state: paused; }
+    .marquee-set { display: flex; align-items: center; flex-shrink: 0; }
+    .marquee-set span { padding: 0 clamp(1rem, 2vw, 2.25rem); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.25rem, 5.5vw, 6rem); line-height: 1.15; white-space: nowrap; color: #24221b; }
+    .marquee-row.is-reverse .marquee-set span { color: transparent; -webkit-text-stroke: 1px #928c6b; font-style: italic; }
+    .marquee-set i { width: 0.6rem; height: 0.6rem; border-radius: 999px; background: #b5b294; flex-shrink: 0; }
+    @keyframes tci-drift { to { transform: translateX(-50%); } }
+
+    /* 08 FAQ: smooth opening where the browser supports animating to height:auto */
+    @supports (interpolate-size: allow-keywords) {
+      .faq { interpolate-size: allow-keywords; }
+      .faq details::details-content { height: 0; overflow: clip; transition: height 0.4s cubic-bezier(0.2, 0.7, 0.2, 1), content-visibility 0.4s allow-discrete; }
+      .faq details[open]::details-content { height: auto; }
+    }
+    .faq-item.is-hidden { display: none; }
+
+    /* Section rail */
+    .rail { opacity: 0; pointer-events: none; transition: opacity 0.4s ease; }
+    .rail.is-shown { opacity: 1; pointer-events: auto; }
+    .rail ol { display: flex; flex-direction: column; align-items: flex-end; }
+    .rail a {
+      display: flex; align-items: center; justify-content: flex-end; gap: 0.6rem; padding: 0.32rem 0;
+      font: 400 0.7rem/1 "IBM Plex Mono", ui-monospace, monospace; letter-spacing: 0.12em; text-transform: uppercase;
+      color: #24221b; transition: color 0.4s ease;
+    }
+    .rail-tick { display: block; width: 12px; height: 2px; background: currentColor; opacity: 0.3; transition: width 0.35s ease, opacity 0.35s ease, background-color 0.35s ease; }
+    .rail a:hover .rail-tick { opacity: 0.8; }
+    .rail a.is-current .rail-tick { width: 26px; opacity: 1; background: #928c6b; }
+    .rail-label {
+      opacity: 0; transform: translateX(6px); white-space: nowrap; padding: 0.3rem 0.55rem; border-radius: 999px;
+      background: rgba(247, 246, 242, 0.94); transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    .rail:hover .rail-label, .rail a:focus-visible .rail-label { opacity: 1; transform: none; }
+    .rail a.is-current .rail-label { color: #928c6b; }
+    .rail.on-dark a { color: #efece2; }
+    .rail.on-dark a.is-current .rail-tick { background: #cdbf8c; }
+    .rail.on-dark .rail-label { background: rgba(29, 32, 24, 0.94); }
+    .rail.on-dark a.is-current .rail-label { color: #cdbf8c; }
+    #read-progress { transition: transform 0.12s linear; }
 
     @media (prefers-reduced-motion: reduce) {
-      .logo-draw .logo-seg { animation: none; stroke-dashoffset: 0; }
+      .marquee-row, .jeff-badge-ring { animation: none; }
+      .jeff-photo { transform: none; }
+      .svc-link::before, .svc-name, .svc-arrow, .svc-pane, .svc-pane img, .proc-dot, .quote-card, [data-work-progress] { transition: none !important; }
+      .chapter { clip-path: none; }
+      .why-media figure, .why-captions p, .why-item, .why-num, .rail, .rail-tick, .rail-label, #read-progress { transition: none !important; }
+      .logo-img { animation: none; }
+      .logo-sheen { display: none; }
       .rise, .load-fade { animation: none; transform: none; opacity: 1; }
-      .js [data-reveal], .js [data-reveal]:not(.is-in) .grow { opacity: 1; transform: none; transition: none; }
     }
   </style>
 </head>
 
-<body id="top" class="bg-white font-sans text-ink antialiased motion-safe:[scroll-behavior:smooth]">
+<body id="top" class="bg-paper font-sans text-ink antialiased motion-safe:[scroll-behavior:smooth]">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-3 focus:py-2">Skip to content</a>
 
-  <header id="site-header" style="--t:1.95s" class="load-fade fixed inset-x-0 top-0 z-40 flex items-center justify-between gap-4 px-[max(1rem,3vw)] py-[max(0.875rem,1.1vw)] text-meta transition-[background-color,box-shadow] duration-300 [&.is-stuck]:bg-white/90 [&.is-stuck]:shadow-[0_1px_0_#e4e4e4] [&.is-stuck]:backdrop-blur">
-    <div class="flex items-center gap-[max(0.875rem,1.8vw)]">
-      <a id="mini-logo" href="#top" aria-label="Terrene Craft International — back to top" class="opacity-0 transition-opacity">
-        <svg class="block h-[1.35em] w-auto" viewBox="0 0 234 118" aria-hidden="true">
-          <path class="logo-seg" stroke="#508d24" d="M0 9H40" /><path class="logo-seg" stroke="#e2a72e" d="M40 9H80" />
-          <path class="logo-seg" stroke="#6b93c4" d="M40 17V59" /><path class="logo-seg" stroke="#8b5a2b" d="M40 59V117" />
-          <g transform="translate(106 0)">
-            <path class="logo-seg" stroke="#1f5c3a" d="M86 9H58" /><path class="logo-seg" stroke="#cf5a3c" d="M58 9A50 50 0 0 0 8 59" />
-            <path class="logo-seg" stroke="#93b89c" d="M8 59A50 50 0 0 0 58 109" /><path class="logo-seg" stroke="#bfa073" d="M58 109H86" />
-          </g>
-          <g transform="translate(218 0)">
-            <path class="logo-seg" stroke="#7a5aa6" d="M8 1V59" /><path class="logo-seg" stroke="#5d6a2b" d="M8 59V117" />
-          </g>
-        </svg>
+  <header id="site-header" style="--t:2.35s" class="load-fade fixed inset-x-0 top-0 z-40 flex items-center justify-between gap-4 px-[max(1rem,3vw)] py-[max(0.7rem,0.8vw)] text-meta transition-[background-color,box-shadow] duration-300 [&.is-stuck]:bg-paper/90 [&.is-stuck]:shadow-[0_1px_0_#e3e0d6] [&.is-stuck]:backdrop-blur">
+    <div class="flex items-center gap-[max(0.75rem,1.4vw)]">
+      <a id="mini-logo" class="home-link group flex items-center gap-3 opacity-0 transition-opacity" href="#top" aria-label="Terrene Craft International — back to top">
+        <img class="home-globe block h-[2.5em] w-auto" src="images/tci-globe-mini.png" width="160" height="125" alt="" />
+        <span class="home-word hidden whitespace-nowrap py-1 font-serif text-[1.15em] leading-none xl:inline">Terrene Craft International</span>
       </a>
+      <span class="hidden h-7 w-px bg-[#dcd8ca] md:block" aria-hidden="true"></span>
       <nav aria-label="Primary">
-        <ul class="flex gap-[max(0.875rem,1.8vw)]">
-          <li><a class="hover:underline underline-offset-4" href="#services">Services</a></li>
-          <li><a class="hover:underline underline-offset-4" href="#work">Projects</a></li>
-          <li class="hidden md:block"><a class="hover:underline underline-offset-4" href="#why">Why TCI</a></li>
-          <li><a class="hover:underline underline-offset-4" href="#faq">FAQ</a></li>
-          <li><a class="hover:underline underline-offset-4" href="#contact">Contact</a></li>
+        <ul class="flex items-center gap-0.5 rounded-full border border-[#dcd8ca] bg-white/60 p-1">
+          <!-- services-menu:start -->
+          <li class="md:relative" data-menu>
+            <button type="button" class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white [&.is-here]:bg-ink [&.is-here]:text-white flex items-center gap-1.5" aria-expanded="false" aria-controls="services-menu" data-menu-button data-spy="#services">Services<svg class="menu-chevron h-[0.62em] w-[0.62em]" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5" /></svg></button>
+            <div id="services-menu" class="menu-panel absolute inset-x-[max(1rem,3vw)] top-full mt-2 rounded-2xl border border-[#dcd8ca] bg-paper text-[0.95rem] text-ink shadow-[0_22px_48px_-16px_rgba(36,34,27,0.35)] max-h-[calc(100dvh-10.5rem)] overflow-y-auto md:inset-x-auto md:left-0 md:max-h-none md:w-[40rem] md:overflow-visible" data-menu-panel>
+              <ul class="grid gap-0.5 p-2 sm:grid-cols-2">
+              <li><a class="flex gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-[#efebdf] focus-visible:bg-[#efebdf] aria-[current=page]:bg-[#efebdf]" href="landscape-project-management.html"><span class="mt-[0.6em] h-[3px] w-5 shrink-0" style="background:#928c6b" aria-hidden="true"></span><span><span class="block font-serif text-[1.05rem] leading-snug">Landscape Project Management</span><span class="mt-0.5 block text-[0.8rem] text-mute">Core service</span></span></a></li>
+              <li><a class="flex gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-[#efebdf] focus-visible:bg-[#efebdf] aria-[current=page]:bg-[#efebdf]" href="master-planning.html"><span class="mt-[0.6em] h-[3px] w-5 shrink-0" style="background:#b8a676" aria-hidden="true"></span><span><span class="block font-serif text-[1.05rem] leading-snug">Master Planning &amp; Feasibility Studies</span><span class="mt-0.5 block text-[0.8rem] text-mute">Plan first</span></span></a></li>
+              <li><a class="flex gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-[#efebdf] focus-visible:bg-[#efebdf] aria-[current=page]:bg-[#efebdf]" href="urban-landscape-design.html"><span class="mt-[0.6em] h-[3px] w-5 shrink-0" style="background:#9c7c52" aria-hidden="true"></span><span><span class="block font-serif text-[1.05rem] leading-snug">Urban Landscape Design &amp; Public Spaces</span><span class="mt-0.5 block text-[0.8rem] text-mute">Streets, plazas &amp; parks</span></span></a></li>
+              <li><a class="flex gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-[#efebdf] focus-visible:bg-[#efebdf] aria-[current=page]:bg-[#efebdf]" href="residential-estates.html"><span class="mt-[0.6em] h-[3px] w-5 shrink-0" style="background:#7d8462" aria-hidden="true"></span><span><span class="block font-serif text-[1.05rem] leading-snug">Residential Estates &amp; Developments</span><span class="mt-0.5 block text-[0.8rem] text-mute">For developers</span></span></a></li>
+              <li><a class="flex gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-[#efebdf] focus-visible:bg-[#efebdf] aria-[current=page]:bg-[#efebdf]" href="podium-building-landscapes.html"><span class="mt-[0.6em] h-[3px] w-5 shrink-0" style="background:#b5b294" aria-hidden="true"></span><span><span class="block font-serif text-[1.05rem] leading-snug">Podium, Building &amp; Hotel Landscapes</span><span class="mt-0.5 block text-[0.8rem] text-mute">Roof gardens, podiums &amp; green walls</span></span></a></li>
+              <li><a class="flex gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-[#efebdf] focus-visible:bg-[#efebdf] aria-[current=page]:bg-[#efebdf]" href="private-residential.html"><span class="mt-[0.6em] h-[3px] w-5 shrink-0" style="background:#5e5840" aria-hidden="true"></span><span><span class="block font-serif text-[1.05rem] leading-snug">Private Residences &amp; Landscape Renovations</span><span class="mt-0.5 block text-[0.8rem] text-mute">No job too small</span></span></a></li>
+              </ul>
+              <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-rule px-5 py-3 text-[0.85rem]">
+                <a class="underline decoration-1 underline-offset-4 hover:text-brass" href="#services">Overview of all services</a>
+                <a class="text-body hover:text-ink" href="contacts.html">Not sure which? <span class="underline decoration-1 underline-offset-4">Book a free site inspection</span> <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </li>
+          <!-- services-menu:end -->
+          <li><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white [&.is-here]:bg-ink [&.is-here]:text-white" href="#work">Projects</a></li>
+          <li class="hidden md:block"><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white [&.is-here]:bg-ink [&.is-here]:text-white" href="#why">Why TCI</a></li>
+          <li><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white [&.is-here]:bg-ink [&.is-here]:text-white" href="#faq">FAQ</a></li>
+          <li><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white" href="contacts.html">Contact</a></li>
         </ul>
       </nav>
     </div>
-    <div class="hidden gap-[max(1rem,1.8vw)] lg:flex">
-      <a class="hover:underline underline-offset-4" href="tel:+61432043608">+61 432 043 608</a>
-      <a class="hover:underline underline-offset-4" href="mailto:admin@tci.land">admin@tci.land</a>
+    <div class="hidden items-center gap-[max(0.5rem,1vw)] lg:flex">
+      <a class="flex items-center gap-2 rounded-full px-3 py-1.5 transition-colors hover:bg-[#e9e5d8]" href="tel:+61432043608"><svg class="h-[1.05em] w-[1.05em] text-[#928c6b]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" /></svg>+61 432 043 608</a>
+      <a class="rounded-full bg-ink px-5 py-2 text-white transition-colors hover:bg-[#928c6b]" href="contacts.html">Free site inspection</a>
     </div>
+    <span id="read-progress" class="pointer-events-none absolute inset-x-0 bottom-0 h-[2px] origin-left scale-x-0 bg-brass" aria-hidden="true"></span>
   </header>
+
+  <!-- Section rail (wide screens): where you are on the page; names show on hover -->
+  <nav id="rail" class="rail fixed right-[max(0.5rem,0.9vw)] top-1/2 z-30 hidden -translate-y-1/2 xl:block" aria-label="Sections on this page">
+    <ol>
+      <li><a href="#services"><span class="rail-label">01 Services</span><span class="rail-tick"></span></a></li>
+      <li><a href="#work"><span class="rail-label">02 Projects</span><span class="rail-tick"></span></a></li>
+      <li><a href="#why"><span class="rail-label">03 Why TCI</span><span class="rail-tick"></span></a></li>
+      <li><a href="#process"><span class="rail-label">04 How we work</span><span class="rail-tick"></span></a></li>
+      <li><a href="#jeff"><span class="rail-label">05 Key person</span><span class="rail-tick"></span></a></li>
+      <li><a href="#testimonials"><span class="rail-label">06 Testimonials</span><span class="rail-tick"></span></a></li>
+      <li><a href="#areas"><span class="rail-label">07 Where we work</span><span class="rail-tick"></span></a></li>
+      <li><a href="#faq"><span class="rail-label">08 FAQ</span><span class="rail-tick"></span></a></li>
+      <li><a href="#contact"><span class="rail-label">09 Contact</span><span class="rail-tick"></span></a></li>
+    </ol>
+  </nav>
 
   <main id="main" tabindex="-1">
     <!-- Hero -->
     <section class="pt-[max(6.5rem,10vw)]">
-      <h1 style="--t:1.8s" class="load-fade px-4 text-center text-meta text-body">Landscape Architect &amp; Landscape Project Management <span class="whitespace-nowrap">— Gold Coast, Queensland</span></h1>
+      <h1 style="--t:2.2s" class="load-fade px-4 text-center font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-body">Landscape Project Management &amp; Landscape Architecture <span class="whitespace-nowrap">— Gold Coast, Queensland</span></h1>
       <div class="mt-[max(2rem,3.2vw)] flex justify-center">
-        <svg id="logo" class="logo-draw block h-[clamp(110px,13vw,260px)] w-auto" viewBox="0 0 234 118" role="img" aria-label="TCI logo">
-          <path class="logo-seg" style="--i:0" pathLength="1" stroke="#508d24" d="M0 9H40" />
-          <path class="logo-seg" style="--i:1" pathLength="1" stroke="#e2a72e" d="M40 9H80" />
-          <path class="logo-seg" style="--i:2" pathLength="1" stroke="#6b93c4" d="M40 17V59" />
-          <path class="logo-seg" style="--i:3" pathLength="1" stroke="#8b5a2b" d="M40 59V117" />
-          <g transform="translate(106 0)">
-            <path class="logo-seg" style="--i:4" pathLength="1" stroke="#1f5c3a" d="M86 9H58" />
-            <path class="logo-seg" style="--i:5" pathLength="1" stroke="#cf5a3c" d="M58 9A50 50 0 0 0 8 59" />
-            <path class="logo-seg" style="--i:6" pathLength="1" stroke="#93b89c" d="M8 59A50 50 0 0 0 58 109" />
-            <path class="logo-seg" style="--i:7" pathLength="1" stroke="#bfa073" d="M58 109H86" />
-          </g>
-          <g transform="translate(218 0)">
-            <path class="logo-seg" style="--i:8" pathLength="1" stroke="#7a5aa6" d="M8 1V59" />
-            <path class="logo-seg" style="--i:9" pathLength="1" stroke="#5d6a2b" d="M8 59V117" />
-          </g>
-        </svg>
+        <div id="logo" class="relative aspect-[1600/1246] h-[clamp(150px,17vw,340px)] cursor-default" role="img" aria-label="TCI globe logo">
+          <img class="logo-img block h-full w-full" src="images/tci-globe-900.jpg" width="900" height="701" alt="" fetchpriority="high" />
+          <span class="logo-sheen" aria-hidden="true"></span>
+        </div>
       </div>
     </section>
 
     <!-- Terrene / Craft / International -->
-    <section id="intro" aria-label="Terrene Craft International" class="relative mt-[max(2rem,2vw)] grid gap-y-12 px-[max(1rem,3vw)] lg:grid-cols-3 lg:gap-x-[3vw]">
-      <p class="intro-slogan text-center font-serif text-gloss italic text-body lg:col-span-3"><span class="load-fade" style="--t:1.65s">The art of earth, across nations.</span></p>
+    <section id="intro" aria-label="Terrene Craft International" class="relative mt-[max(2rem,2vw)] grid gap-y-12 px-[max(1rem,3vw)] md:grid-cols-2 md:gap-x-[5vw] lg:grid-cols-3 lg:gap-x-[3vw]">
+      <p class="intro-slogan text-center font-serif text-gloss italic text-body md:col-span-2 lg:col-span-3"><span class="load-fade" style="--t:2.05s">The art of earth, across nations.</span></p>
 
       <article>
-        <h2 class="text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:0">Terrene</span></span></h2>
+        <h2 class="font-serif text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:0">Terrene</span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">adj.</span><i>of earth</i></p>
-          <p class="mt-[max(1rem,1.4vw)] max-w-[19em] font-serif text-lede text-body">A boutique design studio offering sustainable, integrated, bespoke landscape architectural and landscape project management services — imaginative but practical solutions that cater for each client’s use expectations and budget.</p>
+          <p class="mt-[max(1rem,1.4vw)] max-w-[19em] text-lede text-body">A boutique studio offering sustainable, integrated, bespoke landscape project management and landscape architectural services — imaginative but practical solutions on every kind of site, built to each client’s use expectations and budget.</p>
           <ul class="mt-[max(1.25rem,2.2vw)] text-meta leading-[2.2] [&_a]:underline [&_a]:decoration-black/20 [&_a]:decoration-1 [&_a]:underline-offset-[0.3em] [&_a:hover]:decoration-current">
-            <li><a href="#svc-project-management">Landscape Project Management</a></li>
-            <li><a href="#svc-landscape-architecture">Landscape Architecture</a></li>
-            <li><a href="#svc-urban">Urban Landscape Design</a></li>
-            <li><a href="#svc-renovations">Landscape Renovations</a></li>
-            <li><a href="#svc-green-walls">Green Facades &amp; Walls</a></li>
-            <li><a href="#svc-roof-gardens">Roof Gardens</a></li>
+            <li><a href="landscape-project-management.html">Landscape Project Management</a></li>
+            <li><a href="master-planning.html">Master Planning &amp; Feasibility</a></li>
+            <li><a href="urban-landscape-design.html">Urban Landscape Design</a></li>
+            <li><a href="residential-estates.html">Residential Estates</a></li>
+            <li><a href="podium-building-landscapes.html">Podium, Building &amp; Hotel Landscapes</a></li>
+            <li><a href="private-residential.html">Residences &amp; Renovations</a></li>
           </ul>
         </div>
       </article>
 
       <article>
-        <h2 class="text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:1">Craft</span></span></h2>
+        <h2 class="font-serif text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:1">Craft</span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">n.</span><i>art</i></p>
-          <p class="mt-[max(1rem,1.4vw)] max-w-[19em] font-serif text-lede text-body">We start with the end in mind. By “reverse engineering” each design, operational and maintenance requirements, materials selection, sustainability and construction techniques are built into the total design process — bespoke solutions that are cost effective to build and manage, and aesthetic in form.</p>
+          <p class="mt-[max(1rem,1.4vw)] max-w-[19em] text-lede text-body">We start with the end in mind. By “reverse engineering” each design, operational and maintenance requirements, materials selection, sustainability and construction techniques are built into the total design process — bespoke solutions that are cost effective to build and manage, and aesthetic in form.</p>
           <ul class="mt-[max(1.25rem,2.2vw)] text-meta leading-[2.2] [&_a]:underline [&_a]:decoration-black/20 [&_a]:decoration-1 [&_a]:underline-offset-[0.3em] [&_a:hover]:decoration-current">
             <li><a href="#why">Why TCI</a></li>
             <li><a href="#process">How We Work</a></li>
-            <li><a href="design-philosophy.html">Design Philosophy</a></li>
+            <li><a href="#services">Our Services</a></li>
             <li><a href="#work">Projects</a></li>
           </ul>
         </div>
       </article>
 
-      <article>
-        <h2 class="text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:2">International.</span></span></h2>
+      <article class="md:col-span-2 lg:col-span-1">
+        <h2 class="font-serif text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:2">International.</span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">adj.</span><i>across nations</i></p>
-          <p class="mt-[max(1rem,1.4vw)] max-w-[19em] font-serif text-lede text-body">Established in 1998 and based on the Gold Coast since 2017, our practice is built on lessons learned across project work in Australia, China, Nepal, Korea, Vietnam, Bahrain and Qatar.</p>
+          <p class="mt-[max(1rem,1.4vw)] max-w-[19em] text-lede text-body">Established in 1998 and based on the Gold Coast since 2017, our practice is built on lessons learned across project work in Australia, China, Nepal, Korea, Vietnam, Bahrain and Qatar.</p>
           <ul class="mt-[max(1.25rem,2.2vw)] text-meta leading-[2.2] [&_a]:underline [&_a]:decoration-black/20 [&_a]:decoration-1 [&_a]:underline-offset-[0.3em] [&_a:hover]:decoration-current">
             <li><a href="#areas">Where We Work</a></li>
-            <li><a href="about-us.html">About Us</a></li>
-            <li><a href="key-people.html">Key People</a></li>
+            <li><a href="#jeff">Key People</a></li>
             <li><a href="#testimonials">Testimonials</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="contacts.html">Contact</a></li>
           </ul>
         </div>
       </article>
     </section>
 
-    <!-- Services -->
+    <!-- Services: an index of the six services. Hovering or focusing a row slides in its
+         colour and shows one of its projects, with a short description, in the preview
+         beside the list. Phones show the description in each row instead. -->
     <section id="services" class="mt-[max(6rem,16vw)] scroll-mt-24 px-[max(1rem,3vw)]">
-      <div class="grid gap-y-12 lg:grid-cols-3 lg:gap-x-[3vw]">
-        <div class="lg:sticky lg:top-28 lg:self-start" data-reveal>
-          <p class="flex items-center gap-3 text-meta text-mute"><span class="h-[6px] w-8 bg-[#508d24]" aria-hidden="true"></span>Services</p>
-          <h2 class="mt-4 max-w-[12em] text-display">Landscape architecture &amp; project management services</h2>
-          <p class="mt-5 max-w-[22em] font-serif text-lede text-body">From a single courtyard to a whole precinct, we take landscapes from first sketch to finished site. Every service can be engaged on its own, or together for one point of accountability from concept to handover.</p>
+      <div class="grid gap-y-6 lg:grid-cols-12 lg:gap-x-[3vw]" data-reveal>
+        <div class="lg:col-span-5">
+          <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute"><span class="h-[6px] w-8 bg-[#928c6b]" aria-hidden="true"></span><span class="text-ink">01</span>Services</p>
+          <h2 class="mt-4 max-w-[12em] font-serif text-display">Landscape project management &amp; landscape architecture</h2>
         </div>
+        <p class="max-w-[34em] self-end text-lede text-body lg:col-span-7">Landscape project management is at the heart of our practice — taking landscape works from tender to handover, on time, on budget and as designed. Behind it sits a general landscape architecture practice that works across every project type, from commercial developments and public spaces to estates and private gardens.</p>
+      </div>
 
-        <div class="grid gap-x-[3vw] gap-y-[max(3rem,4vw)] sm:grid-cols-2 lg:col-span-2">
-          <article id="svc-project-management" class="group scroll-mt-28" data-reveal>
-            <span class="grow block h-[6px] w-full bg-[#508d24]" aria-hidden="true"></span>
-            <p class="mt-4 text-meta text-mute">01</p>
-            <h3 class="text-card-lg">Landscape Project Management</h3>
-            <p class="mt-2 font-serif text-lede text-body">Independent management of landscape works from tender to handover — contractor selection and coordination, programme and budget control, site inspections and quality checks — so what gets built matches what was designed.</p>
-          </article>
-          <article id="svc-landscape-architecture" class="group scroll-mt-28" data-reveal style="--d:120ms">
-            <span class="grow block h-[6px] w-full bg-[#e2a72e]" aria-hidden="true"></span>
-            <p class="mt-4 text-meta text-mute">02</p>
-            <h3 class="text-card-lg">Landscape Architecture</h3>
-            <p class="mt-2 font-serif text-lede text-body">Site analysis, concept design, detailed design and construction documentation for residential, commercial and public landscapes — sustainable, integrated and bespoke to each site and its climate.</p>
-          </article>
-          <article id="svc-urban" class="group scroll-mt-28" data-reveal>
-            <span class="grow block h-[6px] w-full bg-[#cf5a3c]" aria-hidden="true"></span>
-            <p class="mt-4 text-meta text-mute">03</p>
-            <h3 class="text-card-lg">Urban Landscape Design</h3>
-            <p class="mt-2 font-serif text-lede text-body">Streetscapes, town centres, plazas, parks and foreshores designed for the people who use them and the councils who maintain them — shade, movement, planting and robust materials working together.</p>
-          </article>
-          <article id="svc-renovations" class="group scroll-mt-28" data-reveal style="--d:120ms">
-            <span class="grow block h-[6px] w-full bg-[#6b93c4]" aria-hidden="true"></span>
-            <p class="mt-4 text-meta text-mute">04</p>
-            <h3 class="text-card-lg">Landscape Renovations</h3>
-            <p class="mt-2 font-serif text-lede text-body">New life for tired gardens, body corporate grounds and commercial landscapes — staged master plans that keep what works, fix what doesn’t, and plan for sustainable growth over time.</p>
-          </article>
-          <article id="svc-green-walls" class="group scroll-mt-28" data-reveal>
-            <span class="grow block h-[6px] w-full bg-[#93b89c]" aria-hidden="true"></span>
-            <p class="mt-4 text-meta text-mute">05</p>
-            <h3 class="text-card-lg">Green Facades &amp; Green Walls</h3>
-            <p class="mt-2 font-serif text-lede text-body">Vertical planting for building facades, courtyards and boundary walls — system selection, species suited to aspect and exposure, irrigation, and a maintenance plan from day one.</p>
-          </article>
-          <article id="svc-roof-gardens" class="group scroll-mt-28" data-reveal style="--d:120ms">
-            <span class="grow block h-[6px] w-full bg-[#7a5aa6]" aria-hidden="true"></span>
-            <p class="mt-4 text-meta text-mute">06</p>
-            <h3 class="text-card-lg">Roof Gardens &amp; Podium Landscapes</h3>
-            <p class="mt-2 font-serif text-lede text-body">Rooftop, podium and terrace landscapes designed around structure, waterproofing, wind and weight loads — places people actually use, high above the street.</p>
-          </article>
-          <p class="text-meta text-body sm:col-span-2" data-reveal>Also: landscape master planning · landscape design guidelines · visual impact assessments. <a class="underline decoration-1 underline-offset-4" href="professional-capabilities.html">All professional capabilities</a></p>
+      <div class="mt-[max(2.5rem,4vw)] grid lg:grid-cols-12 lg:gap-x-[3vw]">
+        <ol class="border-b border-rule lg:col-span-7" data-svc-list>
+          <li class="svc-row border-t border-rule" style="--c:#928c6b">
+            <a class="svc-link grid grid-cols-[2.4rem_1fr_auto] items-baseline gap-x-3 py-[max(1.1rem,1.5vw)] md:grid-cols-[4rem_1fr_auto]" href="landscape-project-management.html">
+              <span class="font-mono text-meta text-mute">01</span>
+              <span>
+                <span class="svc-name block font-serif text-[clamp(1.5rem,2.7vw,3.1rem)] leading-[1.12]">Landscape Project Management</span>
+                <span class="mt-1 block font-mono text-[0.78rem] uppercase tracking-[0.12em] text-[var(--c)] brightness-75">Core service</span>
+                <span class="mt-3 block max-w-[34em] text-meta text-body lg:hidden">Independent management of landscape works from tender to final handover, so what gets built matches what was designed.</span>
+              </span>
+              <span class="svc-arrow text-card-lg" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="svc-row border-t border-rule" style="--c:#b8a676">
+            <a class="svc-link grid grid-cols-[2.4rem_1fr_auto] items-baseline gap-x-3 py-[max(1.1rem,1.5vw)] md:grid-cols-[4rem_1fr_auto]" href="master-planning.html">
+              <span class="font-mono text-meta text-mute">02</span>
+              <span>
+                <span class="svc-name block font-serif text-[clamp(1.5rem,2.7vw,3.1rem)] leading-[1.12]">Master Planning &amp; Feasibility Studies</span>
+                <span class="mt-1 block font-mono text-[0.78rem] uppercase tracking-[0.12em] text-[var(--c)] brightness-75">Plan first</span>
+                <span class="mt-3 block max-w-[34em] text-meta text-body lg:hidden">Master plans and feasibility studies that test what a site can become before major money is spent.</span>
+              </span>
+              <span class="svc-arrow text-card-lg" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="svc-row border-t border-rule" style="--c:#9c7c52">
+            <a class="svc-link grid grid-cols-[2.4rem_1fr_auto] items-baseline gap-x-3 py-[max(1.1rem,1.5vw)] md:grid-cols-[4rem_1fr_auto]" href="urban-landscape-design.html">
+              <span class="font-mono text-meta text-mute">03</span>
+              <span>
+                <span class="svc-name block font-serif text-[clamp(1.5rem,2.7vw,3.1rem)] leading-[1.12]">Urban Landscape Design &amp; Public Spaces</span>
+                <span class="mt-1 block font-mono text-[0.78rem] uppercase tracking-[0.12em] text-[var(--c)] brightness-75">Streets, plazas &amp; parks</span>
+                <span class="mt-3 block max-w-[34em] text-meta text-body lg:hidden">Streetscapes, town centres, plazas, parks and foreshores designed for the people who use them and the councils who maintain them.</span>
+              </span>
+              <span class="svc-arrow text-card-lg" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="svc-row border-t border-rule" style="--c:#7d8462">
+            <a class="svc-link grid grid-cols-[2.4rem_1fr_auto] items-baseline gap-x-3 py-[max(1.1rem,1.5vw)] md:grid-cols-[4rem_1fr_auto]" href="residential-estates.html">
+              <span class="font-mono text-meta text-mute">04</span>
+              <span>
+                <span class="svc-name block font-serif text-[clamp(1.5rem,2.7vw,3.1rem)] leading-[1.12]">Residential Estates &amp; Developments</span>
+                <span class="mt-1 block font-mono text-[0.78rem] uppercase tracking-[0.12em] text-[var(--c)] brightness-75">For developers</span>
+                <span class="mt-3 block max-w-[34em] text-meta text-body lg:hidden">Entry statements, streetscapes, parks and statements of landscape intent, taken through council approval and construction.</span>
+              </span>
+              <span class="svc-arrow text-card-lg" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="svc-row border-t border-rule" style="--c:#b5b294">
+            <a class="svc-link grid grid-cols-[2.4rem_1fr_auto] items-baseline gap-x-3 py-[max(1.1rem,1.5vw)] md:grid-cols-[4rem_1fr_auto]" href="podium-building-landscapes.html">
+              <span class="font-mono text-meta text-mute">05</span>
+              <span>
+                <span class="svc-name block font-serif text-[clamp(1.5rem,2.7vw,3.1rem)] leading-[1.12]">Podium, Building &amp; Hotel Landscapes</span>
+                <span class="mt-1 block font-mono text-[0.78rem] uppercase tracking-[0.12em] text-[var(--c)] brightness-75">Roof gardens, podiums &amp; green walls</span>
+                <span class="mt-3 block max-w-[34em] text-meta text-body lg:hidden">Podium courtyards, roof gardens, green walls and hotel landscapes designed around structure, waterproofing, wind and weight loads.</span>
+              </span>
+              <span class="svc-arrow text-card-lg" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="svc-row border-t border-rule" style="--c:#5e5840">
+            <a class="svc-link grid grid-cols-[2.4rem_1fr_auto] items-baseline gap-x-3 py-[max(1.1rem,1.5vw)] md:grid-cols-[4rem_1fr_auto]" href="private-residential.html">
+              <span class="font-mono text-meta text-mute">06</span>
+              <span>
+                <span class="svc-name block font-serif text-[clamp(1.5rem,2.7vw,3.1rem)] leading-[1.12]">Private Residences &amp; Landscape Renovations</span>
+                <span class="mt-1 block font-mono text-[0.78rem] uppercase tracking-[0.12em] text-[var(--c)] brightness-75">No job too small</span>
+                <span class="mt-3 block max-w-[34em] text-meta text-body lg:hidden">Landscape designs for homes, and staged renovations of tired gardens, body corporate grounds and rural properties.</span>
+              </span>
+              <span class="svc-arrow text-card-lg" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+        </ol>
+
+        <!-- Preview (desktop): follows the row under the pointer or keyboard focus -->
+        <div class="hidden lg:col-span-5 lg:block" aria-hidden="true">
+          <div class="svc-preview relative grid" data-svc-preview>
+            <div class="svc-pane is-current [grid-area:1/1]" style="--c:#928c6b">
+              <div class="overflow-hidden bg-[#efebdf]"><img class="aspect-[4/3] w-full object-cover" src="images/projects/hillsborough-green-1.jpg" width="814" height="543" loading="lazy" alt="" /></div>
+              <p class="mt-3 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-mute">Hillsborough Green &middot; Arundel, Qld</p>
+              <p class="mt-4 text-lede text-body">Independent management of landscape works from tender to final handover: contractor selection and coordination, programme and budget control, site inspections, quality checks and the establishment and maintenance period. Engage us for our own designs, or to deliver a landscape designed by others.</p>
+            </div>
+            <div class="svc-pane [grid-area:1/1]" style="--c:#b8a676">
+              <div class="overflow-hidden bg-[#efebdf]"><img class="aspect-[4/3] w-full object-cover" src="images/projects/nine-dragons-lake-1.jpg" width="800" height="765" loading="lazy" alt="" /></div>
+              <p class="mt-3 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-mute">Nine Dragons Lake &middot; Nanjing, China</p>
+              <p class="mt-4 text-lede text-body">Landscape master plans and land use feasibility studies that test what a site can become: recreation precincts, lake foreshores, estates and industrial sites, with landscape design guidelines and visual impact assessments.</p>
+            </div>
+            <div class="svc-pane [grid-area:1/1]" style="--c:#9c7c52">
+              <div class="overflow-hidden bg-[#efebdf]"><img class="aspect-[4/3] w-full object-cover" src="images/projects/carnarvon-1.jpg" width="833" height="513" loading="lazy" alt="" /></div>
+              <p class="mt-3 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-mute">Carnarvon Town Centre &middot; Jeff&rsquo;s contracted role with Cardno (WA)</p>
+              <p class="mt-4 text-lede text-body">Streetscapes, town centres, plazas, parks and foreshores designed for the people who use them and the councils who maintain them: shade, movement, planting and robust materials working together.</p>
+            </div>
+            <div class="svc-pane [grid-area:1/1]" style="--c:#7d8462">
+              <div class="overflow-hidden bg-[#efebdf]"><img class="aspect-[4/3] w-full object-cover" src="images/projects/worley-drive-1.jpg" width="800" height="620" loading="lazy" alt="" /></div>
+              <p class="mt-3 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-mute">Worley Drive Estate &middot; Gilston, Qld</p>
+              <p class="mt-4 text-lede text-body">Entry statements, streetscapes, parks and statements of landscape intent for housing estates, small-lot housing and townhouse developments, taken through council approval and construction.</p>
+            </div>
+            <div class="svc-pane [grid-area:1/1]" style="--c:#b5b294">
+              <div class="overflow-hidden bg-[#efebdf]"><img class="aspect-[4/3] w-full object-cover" src="images/projects/hua-man-yuan-1.jpg" width="839" height="454" loading="lazy" alt="" /></div>
+              <p class="mt-3 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-mute">Hua Man Yuan &middot; Bao&rsquo;an, China</p>
+              <p class="mt-4 text-lede text-body">Podium courtyards, roof gardens, green walls and hotel landscapes designed around structure, waterproofing, wind and weight loads: places people actually use.</p>
+            </div>
+            <div class="svc-pane [grid-area:1/1]" style="--c:#5e5840">
+              <div class="overflow-hidden bg-[#efebdf]"><img class="aspect-[4/3] w-full object-cover" src="images/projects/owen-residence-1.jpg" width="839" height="714" loading="lazy" alt="" /></div>
+              <p class="mt-3 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-mute">Owen Residence &middot; Casuarina, NSW</p>
+              <p class="mt-4 text-lede text-body">Landscape designs for homes, and staged renovations of tired gardens, body corporate grounds and rural properties. No job too small.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Selected work -->
-    <section id="work" class="mt-[max(6rem,14vw)] scroll-mt-24">
-      <div class="flex flex-wrap items-end justify-between gap-4 px-[max(1rem,3vw)]" data-reveal>
+    <!-- Selected work: a sideways gallery of large cards. Swipe, drag (mouse), scroll
+         sideways or use the arrows; a counter and progress line show where you are -->
+    <section id="work" class="mt-[max(6rem,14vw)] scroll-mt-24" aria-labelledby="work-title">
+      <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-5 px-[max(1rem,3vw)]" data-reveal>
         <div>
-          <p class="flex items-center gap-3 text-meta text-mute"><span class="h-[6px] w-8 bg-[#e2a72e]" aria-hidden="true"></span>Projects</p>
-          <h2 class="mt-4 text-display">Selected landscape projects</h2>
+          <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute"><span class="h-[6px] w-8 bg-[#b8a676]" aria-hidden="true"></span><span class="text-ink">02</span>Projects</p>
+          <h2 id="work-title" class="mt-4 font-serif text-display">Selected landscape projects</h2>
         </div>
-        <a class="text-meta underline decoration-1 underline-offset-4" href="portfolio.html">View the full portfolio</a>
+        <div class="flex items-center gap-3">
+          <span class="mr-2 font-mono text-meta text-mute" data-work-count aria-hidden="true">01 / 06</span>
+          <button type="button" class="work-btn" data-work-prev aria-label="Previous project">&larr;</button>
+          <button type="button" class="work-btn" data-work-next aria-label="Next project">&rarr;</button>
+        </div>
       </div>
 
-      <div class="mt-[max(3rem,6vw)] grid gap-y-14 px-4 md:grid-cols-2 md:gap-x-[8.4vw] md:px-[8.4vw]">
-        <article data-reveal>
-          <a href="contracted-projects.html" tabindex="-1" aria-hidden="true" class="block bg-stone-100">
-            <img src="images/raine-square.jpg" width="694" height="380" class="aspect-[3/2] w-full object-cover" alt="Timber pergola and lounge seating on the level 21 roof terrace at Raine Square, Perth, at dusk" />
+      <div class="work-track mt-[max(2rem,3.5vw)] flex snap-x snap-mandatory gap-[max(1rem,2vw)] overflow-x-auto scroll-px-[max(1rem,3vw)] px-[max(1rem,3vw)] pb-2" data-work-track tabindex="0" aria-label="Selected projects, scrolls sideways">
+        <article class="work-card group w-[84vw] shrink-0 snap-start sm:w-[62vw] lg:w-[42vw]">
+          <a class="relative block overflow-hidden bg-stone-100" href="podium-building-landscapes.html#raine-square" tabindex="-1" aria-hidden="true">
+            <img src="images/raine-square.jpg" width="694" height="380" class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" alt="" draggable="false" />
+            <span class="absolute left-3 top-3 rounded-full border border-white/70 bg-ink/40 px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-white backdrop-blur-sm">Contracted role</span>
           </a>
           <div class="mt-[max(0.75rem,1.2vw)] flex items-baseline justify-between gap-6 text-card">
-            <h3><a class="underline decoration-1 underline-offset-[0.2em]" href="contracted-projects.html">Level 21, Raine Square</a></h3>
+            <h3 class="font-serif"><a class="underline decoration-1 underline-offset-[0.2em]" href="podium-building-landscapes.html#raine-square">Level 21, Raine Square</a></h3>
             <p class="shrink-0 text-mute">Australia</p>
           </div>
-          <p class="text-card">Roof terrace — Perth, Western Australia</p>
+          <p class="text-card text-body">Roof terrace — Perth, Western Australia</p>
         </article>
 
-        <article data-reveal style="--d:150ms">
-          <a href="tci-project-types.html" tabindex="-1" aria-hidden="true" class="block bg-stone-100">
-            <img src="images/wu-ling-yuan.jpg" width="692" height="380" class="aspect-video w-full object-cover" alt="Aerial render of the Wu Ling Yuan resort buildings and gardens set beneath forested mountains" />
+        <article class="work-card group w-[84vw] shrink-0 snap-start sm:w-[62vw] lg:w-[42vw]">
+          <a class="relative block overflow-hidden bg-stone-100" href="podium-building-landscapes.html#wu-ling-yuan" tabindex="-1" aria-hidden="true">
+            <img src="images/wu-ling-yuan.jpg" width="692" height="380" class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" alt="" draggable="false" />
+            <span class="absolute left-3 top-3 rounded-full bg-[#928c6b] px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-white">TCI project</span>
           </a>
           <div class="mt-[max(0.75rem,1.2vw)] flex items-baseline justify-between gap-6 text-card">
-            <h3><a class="underline decoration-1 underline-offset-[0.2em]" href="tci-project-types.html">Wu Ling Yuan International Vacation Hotel</a></h3>
+            <h3 class="font-serif"><a class="underline decoration-1 underline-offset-[0.2em]" href="podium-building-landscapes.html#wu-ling-yuan">Wu Ling Yuan International Vacation Hotel</a></h3>
             <p class="shrink-0 text-mute">China</p>
           </div>
-          <p class="text-card">Hotel landscape — Zhangjiajie, Hunan Province</p>
+          <p class="text-card text-body">Hotel landscape — Zhangjiajie, Hunan Province</p>
         </article>
-      </div>
 
-      <article class="mt-[max(4rem,8.7vw)] px-4 md:px-[9.2vw]" data-reveal>
-        <a href="contracted-projects.html" tabindex="-1" aria-hidden="true" class="grid grid-cols-3 gap-[max(0.25rem,0.6vw)]">
-          <img src="images/lusail-fox-hills.jpg" width="694" height="380" loading="lazy" class="aspect-[3/4] w-full bg-stone-100 object-cover md:aspect-[4/3]" alt="Street-level render of the tree-lined Fox Hills streetscape with flowering trees and colonnaded buildings" />
-          <img src="images/lusail-waterfront.jpg" width="694" height="380" loading="lazy" class="aspect-[3/4] w-full bg-stone-100 object-cover md:aspect-[4/3]" alt="Render of the Lusail waterfront with curving seat walls, lawns and shade structures" />
-          <img src="images/lusail-pocket-parks.jpg" width="694" height="380" loading="lazy" class="aspect-[3/4] w-full bg-stone-100 object-cover md:aspect-[4/3]" alt="Aerial render of the Lusail City coastline and marina islands beside the Fox Hills neighbourhood" />
-        </a>
-        <div class="md:px-[2vw]">
-          <div class="mt-[max(0.75rem,1.2vw)] flex items-baseline justify-between gap-6 text-card-lg">
-            <h3 class="max-w-[85%]"><a class="underline decoration-1 underline-offset-[0.2em]" href="contracted-projects.html">Fox Hills &amp; the Al Kharaej Waterfront, Lusail City</a></h3>
+        <article class="work-card group w-[84vw] shrink-0 snap-start sm:w-[62vw] lg:w-[42vw]">
+          <a class="relative block overflow-hidden bg-stone-100" href="landscape-project-management.html#lusail-waterfront" tabindex="-1" aria-hidden="true">
+            <img src="images/lusail-waterfront.jpg" width="694" height="380" loading="lazy" class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" alt="" draggable="false" />
+            <span class="absolute left-3 top-3 rounded-full border border-white/70 bg-ink/40 px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-white backdrop-blur-sm">Contracted role</span>
+          </a>
+          <div class="mt-[max(0.75rem,1.2vw)] flex items-baseline justify-between gap-6 text-card">
+            <h3 class="font-serif"><a class="underline decoration-1 underline-offset-[0.2em]" href="landscape-project-management.html#lusail-waterfront">Fox Hills &amp; the Al Kharaej Waterfront, Lusail City</a></h3>
             <p class="shrink-0 text-mute">Qatar</p>
           </div>
-          <p class="max-w-[34em] text-card-lg">Streetscapes, pocket parks and waterfront landscapes in the State of Qatar.</p>
-        </div>
-      </article>
+          <p class="text-card text-body">Landscape project management — State of Qatar</p>
+        </article>
 
-      <div class="mt-[max(4rem,10vw)] grid gap-y-14 px-4 md:grid-cols-2 md:gap-x-[8.4vw] md:px-[8.4vw]">
-        <article data-reveal>
-          <a href="tci-project-types.html" tabindex="-1" aria-hidden="true" class="block bg-stone-100">
-            <img src="images/kingdom-of-flowers.jpg" width="694" height="380" loading="lazy" class="aspect-[3/2] w-full object-cover" alt="Colour landscape master plan of the Kingdom of Flowers Estate showing lagoon pools, gardens and pathways" />
+        <article class="work-card group w-[84vw] shrink-0 snap-start sm:w-[62vw] lg:w-[42vw]">
+          <a class="relative block overflow-hidden bg-stone-100" href="podium-building-landscapes.html#kingdom-of-flowers" tabindex="-1" aria-hidden="true">
+            <img src="images/kingdom-of-flowers.jpg" width="694" height="380" loading="lazy" class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" alt="" draggable="false" />
+            <span class="absolute left-3 top-3 rounded-full bg-[#928c6b] px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-white">TCI project</span>
           </a>
           <div class="mt-[max(0.75rem,1.2vw)] flex items-baseline justify-between gap-6 text-card">
-            <h3><a class="underline decoration-1 underline-offset-[0.2em]" href="tci-project-types.html">Kingdom of Flowers Estate</a></h3>
+            <h3 class="font-serif"><a class="underline decoration-1 underline-offset-[0.2em]" href="podium-building-landscapes.html#kingdom-of-flowers">Kingdom of Flowers Estate</a></h3>
             <p class="shrink-0 text-mute">China</p>
           </div>
-          <p class="text-card">Residential estate master plan — Chengdu, Sichuan</p>
+          <p class="text-card text-body">Residential estate master plan — Chengdu, Sichuan</p>
         </article>
 
-        <article class="md:mt-[3.2vw]" data-reveal style="--d:150ms">
-          <a href="contracted-projects.html" tabindex="-1" aria-hidden="true" class="block bg-stone-100">
-            <img src="images/vue-terraces.jpg" width="694" height="380" loading="lazy" class="aspect-video w-full object-cover" alt="Contemporary white townhouses at Vue Terraces, Robina, framed by lush garden planting" />
+        <article class="work-card group w-[84vw] shrink-0 snap-start sm:w-[62vw] lg:w-[42vw]">
+          <a class="relative block overflow-hidden bg-stone-100" href="residential-estates.html#vue-terraces" tabindex="-1" aria-hidden="true">
+            <img src="images/vue-terraces.jpg" width="694" height="380" loading="lazy" class="aspect-[16/10] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" alt="" draggable="false" />
+            <span class="absolute left-3 top-3 rounded-full border border-white/70 bg-ink/40 px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-white backdrop-blur-sm">Contracted role</span>
           </a>
           <div class="mt-[max(0.75rem,1.2vw)] flex items-baseline justify-between gap-6 text-card">
-            <h3><a class="underline decoration-1 underline-offset-[0.2em]" href="contracted-projects.html">Vue Terraces</a></h3>
+            <h3 class="font-serif"><a class="underline decoration-1 underline-offset-[0.2em]" href="residential-estates.html#vue-terraces">Vue Terraces</a></h3>
             <p class="shrink-0 text-mute">Australia</p>
           </div>
-          <p class="text-card">Townhouse landscape — Robina, Gold Coast</p>
+          <p class="text-card text-body">Townhouse landscape — Robina, Gold Coast</p>
         </article>
+
+        <a class="work-card group flex w-[84vw] shrink-0 snap-start flex-col justify-between bg-[#928c6b] p-[max(1.5rem,2.5vw)] text-white transition-colors hover:bg-ink sm:w-[62vw] lg:w-[30vw]" href="portfolio.html">
+          <span class="font-mono text-[0.75rem] uppercase tracking-[0.14em] text-white/80">Full portfolio</span>
+          <span>
+            <span class="block font-serif text-[clamp(2rem,3.6vw,4rem)] leading-[1.05]">See all 42 projects</span>
+            <span class="mt-4 block text-meta text-white/85">Filter by service, or by TCI projects and Jeff&rsquo;s contracted roles.</span>
+            <span class="mt-6 inline-block text-[2rem] transition-transform group-hover:translate-x-2" aria-hidden="true">&rarr;</span>
+          </span>
+        </a>
       </div>
 
-      <p class="mt-[max(3rem,6vw)] max-w-[60em] px-4 text-meta text-mute md:px-[8.4vw]">
-        Some projects shown were delivered by Director Jeffrey Allott while contracted to other organisations.
-        <a class="underline decoration-1 underline-offset-4 hover:text-ink" href="contracted-projects.html">About contracted projects</a>
+      <div class="mt-5 px-[max(1rem,3vw)]" aria-hidden="true">
+        <div class="h-[2px] bg-rule"><div class="h-full origin-left scale-x-0 bg-[#928c6b]" data-work-progress></div></div>
+      </div>
+
+      <p class="mt-[max(2rem,3vw)] max-w-[60em] px-[max(1rem,3vw)] text-meta text-mute">
+        Projects marked &ldquo;Contracted role&rdquo; were delivered by Director Jeffrey Allott in senior roles with other firms — for example, Lusail City as Project Manager – Landscape with Parsons International.
+        <a class="underline decoration-1 underline-offset-4 hover:text-ink" href="portfolio.html#contracted">See all contracted roles</a>
       </p>
     </section>
 
-    <!-- Why TCI -->
-    <section id="why" class="mt-[max(6rem,14vw)] scroll-mt-24 px-[max(1rem,3vw)]">
-      <div class="grid gap-y-12 lg:grid-cols-3 lg:gap-x-[3vw]">
-        <div class="lg:sticky lg:top-28 lg:self-start" data-reveal>
-          <p class="flex items-center gap-3 text-meta text-mute"><span class="h-[6px] w-8 bg-[#cf5a3c]" aria-hidden="true"></span>Why TCI</p>
-          <h2 class="mt-4 max-w-[12em] text-display">Why clients choose Terrene Craft International</h2>
-          <p class="mt-6 font-serif text-quote italic text-body">“Start with the end in mind.”</p>
-        </div>
-        <div class="grid gap-x-[3vw] gap-y-[max(2.5rem,3.5vw)] sm:grid-cols-2 lg:col-span-2">
-          <div data-reveal>
-            <h3 class="text-card-lg">Designed for the whole life of the landscape</h3>
-            <p class="mt-2 font-serif text-lede text-body">We reverse-engineer every design from how it will be built, used and maintained — so materials, planting and irrigation still perform years after handover, not just on opening day.</p>
-          </div>
-          <div data-reveal style="--d:120ms">
-            <h3 class="text-card-lg">Practical, cost effective construction</h3>
-            <p class="mt-2 font-serif text-lede text-body">Good design has to be buildable. We provide practical design solutions for cost effective construction, with budget front of mind from the first sketch to the final invoice.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-card-lg">Director-led, start to finish</h3>
-            <p class="mt-2 font-serif text-lede text-body">As a boutique studio, your project is led by Director and landscape architect Jeffrey Allott — the same person who listens to your brief is the one on site making sure it’s delivered.</p>
-          </div>
-          <div data-reveal style="--d:120ms">
-            <h3 class="text-card-lg">Local studio, international experience</h3>
-            <p class="mt-2 font-serif text-lede text-body">Gold Coast based, with experience shaped by projects across Australia, Asia and the Middle East — from private gardens to new cities.</p>
-          </div>
-        </div>
-      </div>
-
-      <dl class="mt-[max(4rem,7vw)] grid gap-y-10 border-t border-rule pt-[max(2rem,3vw)] sm:grid-cols-3 sm:gap-x-[3vw]">
+    <!-- Why TCI: a dark chapter. The panel opens out to full width as it arrives; the
+         reasons scroll past a pinned frame that crossfades to a matching TCI project -->
+    <section id="why" class="chapter mt-[max(6rem,14vw)] bg-forest text-[#efece2]" data-theme="dark" aria-labelledby="why-title">
+      <div class="px-[max(1.25rem,5vw)] pb-[max(4rem,7vw)] pt-[max(5rem,9vw)]">
         <div data-reveal>
-          <dt class="text-meta text-mute">Established</dt>
-          <dd class="mt-2 text-stat">1998</dd>
+          <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute-dark"><span class="h-[6px] w-8 bg-gilt" aria-hidden="true"></span><span class="text-gilt">03</span>Why TCI</p>
+          <p class="mt-[max(1.5rem,3vw)] max-w-[12em] font-serif text-[clamp(2.75rem,7vw,8.5rem)] italic leading-[1.02] tracking-[-0.02em] text-gilt">&ldquo;Start with the end in mind.&rdquo;</p>
+          <h2 id="why-title" class="mt-[max(1.25rem,2vw)] max-w-[24em] font-serif text-card-lg text-[#efece2]">Why clients choose Terrene Craft International: six things that shape every project we take on.</h2>
         </div>
-        <div data-reveal style="--d:120ms">
-          <dt class="text-meta text-mute">Countries worked in</dt>
-          <dd class="mt-2 text-stat">7</dd>
-        </div>
-        <div data-reveal style="--d:240ms">
-          <dt class="text-meta text-mute">Gold Coast studio since</dt>
-          <dd class="mt-2 text-stat">2017</dd>
-        </div>
-      </dl>
-    </section>
 
-    <!-- Process -->
-    <section id="process" class="mt-[max(6rem,14vw)] scroll-mt-24 px-[max(1rem,3vw)]">
-      <div data-reveal>
-        <p class="flex items-center gap-3 text-meta text-mute"><span class="h-[6px] w-8 bg-[#6b93c4]" aria-hidden="true"></span>How we work</p>
-        <h2 class="mt-4 max-w-[18em] text-display">Our landscape design process, from brief to handover</h2>
+        <div class="mt-[max(3rem,6vw)] grid lg:grid-cols-12 lg:gap-x-[4vw]">
+          <ol class="lg:col-span-6" data-why-list>
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+              <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/gilston-road-1.jpg" width="1045" height="800" loading="lazy" alt="Colour statement of landscape intent for 450 Gilston Road, with open space, planting zones and a legend" /></figure>
+              <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">01</span>
+              <h3 class="mt-4 font-serif text-display">Designed for the whole life of the landscape</h3>
+              <p class="mt-4 max-w-[30em] text-lede text-on-dark">We reverse-engineer every design from how it will be built, used and maintained, so materials, planting and irrigation still perform years after handover, not just on opening day.</p>
+            </li>
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+              <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/yin-residence-1.jpg" width="839" height="660" loading="lazy" alt="Landscape plan for the Yin Residence with numbered planting and materials notes" /></figure>
+              <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">02</span>
+              <h3 class="mt-4 font-serif text-display">Practical, cost effective construction</h3>
+              <p class="mt-4 max-w-[30em] text-lede text-on-dark">Good design has to be buildable. We provide practical design solutions for cost effective construction, with budget front of mind from the first sketch to the final invoice.</p>
+            </li>
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+              <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/hillsborough-green-1.jpg" width="814" height="543" loading="lazy" alt="A new road and street lights through the Hillsborough Green estate during construction" /></figure>
+              <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">03</span>
+              <h3 class="mt-4 font-serif text-display">Project management at the core</h3>
+              <p class="mt-4 max-w-[30em] text-lede text-on-dark">Managing landscape works is what we do best. Director Jeffrey Allott leads every project, coordinating contractors, programme and budget, and is on site to make sure what&rsquo;s built matches what was designed.</p>
+            </li>
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+              <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/wu-ling-yuan-1.jpg" width="839" height="556" loading="lazy" alt="Render of the Wu Ling Yuan hotel gardens, with ponds and planting beneath forested mountains" /></figure>
+              <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">04</span>
+              <h3 class="mt-4 font-serif text-display">Local studio, international experience</h3>
+              <p class="mt-4 max-w-[30em] text-lede text-on-dark">Gold Coast based, with experience shaped by projects across Australia, Asia and the Middle East, from private gardens to new cities.</p>
+            </li>
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+              <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/koefman-residence-1.jpg" width="800" height="600" loading="lazy" alt="Landscape plan for the Koefman Residence with markers keyed to a planting and works schedule" /></figure>
+              <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">05</span>
+              <h3 class="mt-4 font-serif text-display">A free site inspection</h3>
+              <p class="mt-4 max-w-[30em] text-lede text-on-dark">We&rsquo;ll visit your site at no charge to look at it properly and talk through what you need. We&rsquo;d rather win your project on the quality of our thinking than charge you to hear it.</p>
+              <a class="mt-6 inline-flex items-center gap-3 self-start rounded-full bg-gilt px-5 py-2.5 text-meta text-forest transition-colors hover:bg-white" href="contacts.html">Book a free site inspection <span aria-hidden="true">&rarr;</span></a>
+            </li>
+            <li class="why-item border-y border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+              <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/the-moorings-1.jpg" width="768" height="800" loading="lazy" alt="Before and after photos of a renovated timber garden stair at The Moorings on Cavill" /></figure>
+              <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">06</span>
+              <h3 class="mt-4 font-serif text-display">No job too small, no problem too hard</h3>
+              <p class="mt-4 max-w-[30em] text-lede text-on-dark">There&rsquo;s no minimum project size, and smaller jobs are often the most fun. We enjoy the tricky ones too: difficult sites, tight budgets and problems others haven&rsquo;t been able to solve.</p>
+            </li>
+          </ol>
+
+          <!-- Pinned frame (desktop): one TCI project per reason, crossfading as each reason reaches the middle of the screen -->
+          <div class="hidden lg:col-span-6 lg:block" aria-hidden="true">
+            <div class="sticky top-[16vh] pt-[max(2.5rem,3vw)]">
+              <div class="why-media relative aspect-[4/3] bg-[#f3f0e6]">
+                <figure class="is-current absolute inset-0 p-[1.2vw]"><img class="h-full w-full object-contain" src="images/projects/gilston-road-1.jpg" width="1045" height="800" loading="lazy" alt="" /></figure>
+                <figure class="absolute inset-0 p-[1.2vw]"><img class="h-full w-full object-contain" src="images/projects/yin-residence-1.jpg" width="839" height="660" loading="lazy" alt="" /></figure>
+                <figure class="absolute inset-0 p-[1.2vw]"><img class="h-full w-full object-contain" src="images/projects/hillsborough-green-1.jpg" width="814" height="543" loading="lazy" alt="" /></figure>
+                <figure class="absolute inset-0 p-[1.2vw]"><img class="h-full w-full object-contain" src="images/projects/wu-ling-yuan-1.jpg" width="839" height="556" loading="lazy" alt="" /></figure>
+                <figure class="absolute inset-0 p-[1.2vw]"><img class="h-full w-full object-contain" src="images/projects/koefman-residence-1.jpg" width="800" height="600" loading="lazy" alt="" /></figure>
+                <figure class="absolute inset-0 p-[1.2vw]"><img class="h-full w-full object-contain" src="images/projects/the-moorings-1.jpg" width="768" height="800" loading="lazy" alt="" /></figure>
+              </div>
+              <div class="why-captions relative mt-4 h-[1.6em] font-mono text-[clamp(0.72rem,0.85vw,0.95rem)] uppercase tracking-[0.12em] text-mute-dark">
+                <p class="is-current absolute inset-0">450 Gilston Road &middot; Gilston, Qld &middot; Landscape intent</p>
+                <p class="absolute inset-0">Yin Residence &middot; Bundall, Qld &middot; Landscape plan</p>
+                <p class="absolute inset-0">Hillsborough Green &middot; Arundel, Qld &middot; On site</p>
+                <p class="absolute inset-0">Wu Ling Yuan Hotel &middot; Zhangjiajie, China</p>
+                <p class="absolute inset-0">Koefman Residence &middot; Hawthorne, Qld</p>
+                <p class="absolute inset-0">The Moorings on Cavill &middot; Before &amp; after</p>
+              </div>
+              <div class="why-steps mt-5 grid grid-cols-6 gap-1.5">
+                <span class="is-done h-[3px] bg-white/15"></span><span class="h-[3px] bg-white/15"></span><span class="h-[3px] bg-white/15"></span><span class="h-[3px] bg-white/15"></span><span class="h-[3px] bg-white/15"></span><span class="h-[3px] bg-white/15"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <dl class="mt-[max(4rem,7vw)] grid grid-cols-2 gap-x-6 gap-y-10 sm:gap-x-[3vw] lg:grid-cols-4">
+          <div class="border-t border-white/15 pt-5" data-reveal>
+            <dt class="text-meta text-mute-dark">Years as a landscape architect</dt>
+            <dd class="mt-2 font-serif text-stat text-gilt" data-count="35" data-from="0" data-suffix="+">35+</dd>
+          </div>
+          <div class="border-t border-white/15 pt-5" data-reveal style="--d:80ms">
+            <dt class="text-meta text-mute-dark">Established</dt>
+            <dd class="mt-2 font-serif text-stat text-gilt" data-count="1998" data-from="1970">1998</dd>
+          </div>
+          <div class="border-t border-white/15 pt-5" data-reveal style="--d:160ms">
+            <dt class="text-meta text-mute-dark">Countries worked in</dt>
+            <dd class="mt-2 font-serif text-stat text-gilt" data-count="7" data-from="0">7</dd>
+          </div>
+          <div class="border-t border-white/15 pt-5" data-reveal style="--d:240ms">
+            <dt class="text-meta text-mute-dark">Gold Coast studio since</dt>
+            <dd class="mt-2 font-serif text-stat text-gilt" data-count="2017" data-from="1990">2017</dd>
+          </div>
+        </dl>
       </div>
-      <ol class="mt-[max(3rem,5vw)] grid gap-y-10 md:grid-cols-5 md:gap-x-[2vw]" data-reveal>
-        <li>
-          <span class="grow block h-[6px] bg-[#508d24]" aria-hidden="true"></span>
-          <p class="mt-4 text-meta text-mute">01</p>
-          <h3 class="text-card">Brief &amp; site analysis</h3>
-          <p class="mt-2 font-serif text-lede text-body">We meet on site to understand how you’ll use the space, your budget, and the site’s soils, drainage, aspect and planning controls.</p>
-        </li>
-        <li>
-          <span class="grow block h-[6px] bg-[#e2a72e]" style="--d:120ms" aria-hidden="true"></span>
-          <p class="mt-4 text-meta text-mute">02</p>
-          <h3 class="text-card">Concept design</h3>
-          <p class="mt-2 font-serif text-lede text-body">Layout options, sketches and a planting palette, with early cost guidance so decisions are made with eyes open.</p>
-        </li>
-        <li>
-          <span class="grow block h-[6px] bg-[#cf5a3c]" style="--d:240ms" aria-hidden="true"></span>
-          <p class="mt-4 text-meta text-mute">03</p>
-          <h3 class="text-card">Detailed design &amp; documentation</h3>
-          <p class="mt-2 font-serif text-lede text-body">Plans, sections, specifications and planting schedules — ready for approval, pricing and construction.</p>
-        </li>
-        <li>
-          <span class="grow block h-[6px] bg-[#6b93c4]" style="--d:360ms" aria-hidden="true"></span>
-          <p class="mt-4 text-meta text-mute">04</p>
-          <h3 class="text-card">Approvals &amp; tender</h3>
-          <p class="mt-2 font-serif text-lede text-body">Landscape plans for council, liaison with authorities, and competitive pricing from suitable contractors.</p>
-        </li>
-        <li>
-          <span class="grow block h-[6px] bg-[#7a5aa6]" style="--d:480ms" aria-hidden="true"></span>
-          <p class="mt-4 text-meta text-mute">05</p>
-          <h3 class="text-card">Construction &amp; handover</h3>
-          <p class="mt-2 font-serif text-lede text-body">Landscape project management on site, inspections and defects, then a maintenance plan so the landscape keeps getting better.</p>
-        </li>
-      </ol>
     </section>
 
-    <!-- Testimonials -->
-    <section id="testimonials" class="mt-[max(6rem,14vw)] scroll-mt-24 px-[max(1rem,3vw)]">
+    <!-- Process: a timeline that draws itself as you scroll; each step lights up as the line
+         reaches it. Across the page on desktop, down the left edge on phones. -->
+    <section id="process" class="scroll-mt-16 bg-sand px-[max(1rem,3vw)] py-[max(5rem,8vw)]">
+      <div data-reveal>
+        <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute"><span class="h-[6px] w-8 bg-[#7d8462]" aria-hidden="true"></span><span class="text-ink">04</span>How we work</p>
+        <h2 class="mt-4 max-w-[18em] font-serif text-display">Our landscape design process, from brief to handover</h2>
+      </div>
+      <div class="proc relative mt-[max(3rem,5vw)]" data-proc>
+        <div class="proc-rail" aria-hidden="true"><span class="proc-fill" data-proc-fill></span></div>
+        <ol class="grid gap-y-12 md:grid-cols-5 md:gap-x-[2vw]">
+        <li class="proc-step relative pl-16 md:pl-0 md:pt-20">
+          <span class="proc-dot" aria-hidden="true">01</span>
+          <h3 class="font-serif text-card-lg">Free site inspection &amp; brief</h3>
+          <p class="mt-2 text-lede text-body">We start with a free site inspection to understand how you&rsquo;ll use the space, your budget, and the site&rsquo;s soils, drainage, aspect and planning controls.</p>
+        </li>
+        <li class="proc-step relative pl-16 md:pl-0 md:pt-20">
+          <span class="proc-dot" aria-hidden="true">02</span>
+          <h3 class="font-serif text-card-lg">Concept design</h3>
+          <p class="mt-2 text-lede text-body">Layout options, sketches and a planting palette, with early cost guidance so decisions are made with eyes open.</p>
+        </li>
+        <li class="proc-step relative pl-16 md:pl-0 md:pt-20">
+          <span class="proc-dot" aria-hidden="true">03</span>
+          <h3 class="font-serif text-card-lg">Detailed design &amp; documentation</h3>
+          <p class="mt-2 text-lede text-body">Plans, sections, specifications and planting schedules, ready for approval, pricing and construction.</p>
+        </li>
+        <li class="proc-step relative pl-16 md:pl-0 md:pt-20">
+          <span class="proc-dot" aria-hidden="true">04</span>
+          <h3 class="font-serif text-card-lg">Approvals &amp; tender</h3>
+          <p class="mt-2 text-lede text-body">DA and BA landscape plans, council liaison and project administration, and competitive pricing from suitable contractors.</p>
+        </li>
+        <li class="proc-step relative pl-16 md:pl-0 md:pt-20">
+          <span class="proc-dot" aria-hidden="true">05</span>
+          <h3 class="font-serif text-card-lg">Construction &amp; handover</h3>
+          <p class="mt-2 text-lede text-body">Landscape project management on site, then through the establishment and maintenance period to final handover, set to suit private or council requirements.</p>
+        </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Key person: a magazine-style profile. Arched portrait (drifts gently as you scroll)
+         with a slowly turning badge, a large two-tone name, and a career timeline -->
+    <section id="jeff" class="mt-[max(6rem,14vw)] scroll-mt-24 px-[max(1rem,3vw)]">
+      <div class="grid gap-y-12 lg:grid-cols-12 lg:gap-x-[4vw]">
+        <div class="lg:col-span-5" data-reveal>
+          <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute"><span class="h-[6px] w-8 bg-[#9c7c52]" aria-hidden="true"></span><span class="text-ink">05</span>Key person</p>
+          <div class="relative mt-8 max-w-[24rem]">
+            <div class="overflow-hidden rounded-t-full bg-stone-200">
+              <img src="images/jeffrey-allott.jpg" width="448" height="488" loading="lazy" class="jeff-photo aspect-[4/5] w-full object-cover object-top saturate-[0.85]" alt="Portrait of Jeffrey Allott, Director of Terrene Craft International" />
+            </div>
+            <svg class="jeff-badge absolute -right-4 -top-4 h-[clamp(6.5rem,10vw,9rem)] w-[clamp(6.5rem,10vw,9rem)] sm:-right-10" viewBox="0 0 200 200" aria-hidden="true">
+              <circle cx="100" cy="100" r="98" fill="#24221b" />
+              <defs><path id="badge-ring" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0" /></defs>
+              <g class="jeff-badge-ring">
+                <text fill="#cdbf8c" font-family="IBM Plex Mono, monospace" font-size="13"><textPath href="#badge-ring" textLength="448" lengthAdjust="spacing">LANDSCAPE ARCHITECT · PROJECT MANAGER · </textPath></text>
+              </g>
+              <text x="100" y="98" text-anchor="middle" fill="#f7f6f2" font-family="Georgia, serif" font-size="40">35+</text>
+              <text x="100" y="124" text-anchor="middle" fill="#a29d88" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">YEARS</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7" data-reveal style="--d:120ms">
+          <h2 class="font-serif text-[clamp(3rem,7.5vw,8.5rem)] leading-[0.95] tracking-[-0.02em]">Jeffrey <span class="block italic text-[#928c6b]">Allott</span></h2>
+          <p class="mt-5 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-body">Director · Landscape Architect · Landscape Project Manager</p>
+          <p class="mt-8 max-w-[34em] font-serif text-quote text-ink">Jeff is a qualified landscape architect with more than 35 years&rsquo; experience, and a former board member of the Australian Institute of Landscape Architects (AILA).</p>
+          <p class="mt-5 max-w-[38em] text-lede text-body">His philosophy is that good design for construction comes from coordinating closely with every design and construction professional on a project, and from knowing how landscape materials are selected, built and maintained. The result is the most cost effective, sustainable solution for the client — with construction detailing that limits wasted materials — and a landscape that is well built and beautiful.</p>
+
+          <h3 class="mt-[max(2.5rem,3.5vw)] font-mono text-[0.8rem] uppercase tracking-[0.14em] text-mute">Qualifications</h3>
+          <ul class="mt-4 grid gap-3 sm:grid-cols-3">
+            <li class="rounded-2xl bg-sand p-5"><span class="block font-serif text-card">Bachelor of Applied Science</span><span class="mt-2 block text-meta text-body">With Distinction, Planning and Landscape Architecture — QUT</span></li>
+            <li class="rounded-2xl bg-sand p-5"><span class="block font-serif text-card">Graduate Diploma</span><span class="mt-2 block text-meta text-body">Landscape Architecture — QUT</span></li>
+            <li class="rounded-2xl bg-sand p-5"><span class="block font-serif text-card">Diploma</span><span class="mt-2 block text-meta text-body">Project Management</span></li>
+          </ul>
+
+          <h3 class="mt-[max(2.5rem,3.5vw)] font-mono text-[0.8rem] uppercase tracking-[0.14em] text-mute">Career highlights</h3>
+          <ol class="career mt-5 border-l border-[#d6d2c4] pl-7">
+            <li><span class="career-year">2019–</span><span>Director, Terrene Craft International — Gold Coast</span></li>
+            <li><span class="career-year">2020–21</span><span>Associate Director, GroupGSA — Brisbane</span></li>
+            <li><span class="career-year">2017–19</span><span>Manager, Landscape Architecture &amp; Urban Design, Planit Consulting — Gold Coast</span></li>
+            <li><span class="career-year">2014–16</span><span>Project Manager – Landscape, Parsons International — Lusail City, Qatar</span></li>
+            <li><span class="career-year">2010–14</span><span>Manager, Landscape Architecture (WA), Cardno — Perth</span></li>
+            <li><span class="career-year">2007–09</span><span>Senior Landscape Architect, WS Atkins and Dar Al Handasah — Kingdom of Bahrain</span></li>
+            <li><span class="career-year">2001–07</span><span>Senior Landscape Architect and Division Manager — Australia and China</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials: a quote wall on a deep olive band, staggered, each quote rising in as
+         it arrives -->
+    <section id="testimonials" class="mt-[max(6rem,14vw)] scroll-mt-16 bg-[#3f4530] px-[max(1.25rem,5vw)] py-[max(5rem,8vw)] text-[#f3f1ea]" data-theme="dark">
       <div class="flex flex-wrap items-end justify-between gap-4" data-reveal>
         <div>
-          <p class="flex items-center gap-3 text-meta text-mute"><span class="h-[6px] w-8 bg-[#7a5aa6]" aria-hidden="true"></span>Testimonials</p>
-          <h2 class="mt-4 text-display">What our clients say</h2>
+          <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-[#b9b9a0]"><span class="h-[6px] w-8 bg-gilt" aria-hidden="true"></span><span class="text-gilt">06</span>Testimonials</p>
+          <h2 class="mt-4 font-serif text-display">What our clients say</h2>
         </div>
-        <a class="text-meta underline decoration-1 underline-offset-4" href="testimonials.html">Read full testimonials</a>
+        <a class="text-meta underline decoration-gilt decoration-1 underline-offset-4 hover:text-gilt" href="portfolio.html">See the projects</a>
       </div>
-      <div class="mt-[max(3rem,5vw)] grid gap-x-[3vw] gap-y-[max(3rem,5vw)] md:grid-cols-2">
-        <figure data-reveal>
-          <span class="font-serif text-[clamp(3rem,5vw,6rem)] leading-none text-[#508d24]" aria-hidden="true">“</span>
-          <blockquote class="-mt-[0.3em] font-serif text-quote">The outcome was to expectations, and above. I unreservedly recommend Jeff and his team. He never faded into the distance, was always contactable, was always on time, and left no detail unattended.</blockquote>
-          <figcaption class="mt-5 text-meta"><span class="text-ink">Alex Koefman</span> <span class="text-mute">— Koefman Residence</span></figcaption>
+      <div class="mt-[max(3rem,5vw)] grid items-start gap-6 md:grid-cols-2 md:gap-x-[3vw]">
+        <div class="grid gap-6 md:gap-[max(1.5rem,2.5vw)]">
+        <figure class="quote-card rounded-[1.75rem] bg-white/[0.06] p-[max(1.5rem,2.6vw)] ring-1 ring-white/10" data-reveal>
+          <span class="block font-serif text-[clamp(4rem,6vw,7rem)] leading-[0.6] text-gilt" aria-hidden="true">&ldquo;</span>
+          <blockquote class="mt-2 font-serif text-quote">The outcome was to expectations, and above. I unreservedly recommend Jeff and his team. He never faded into the distance, was always contactable, was always on time, and left no detail unattended.</blockquote>
+          <figcaption class="mt-6 flex items-center gap-3 text-meta"><span class="h-px w-8 bg-gilt" aria-hidden="true"></span><span><span class="text-[#f3f1ea]">Alex Koefman</span> <span class="text-[#b9b9a0]">— Koefman Residence</span></span></figcaption>
         </figure>
-        <figure data-reveal style="--d:150ms">
-          <span class="font-serif text-[clamp(3rem,5vw,6rem)] leading-none text-[#cf5a3c]" aria-hidden="true">“</span>
-          <blockquote class="-mt-[0.3em] font-serif text-quote">Jeff is a lateral thinker and happy to work through multiple competing constraints and opportunities within a design, proposing options that are both exciting and achievable.</blockquote>
-          <figcaption class="mt-5 text-meta"><span class="text-ink">Matthew Young</span> <span class="text-mute">— Founder &amp; Director, studio3eight</span></figcaption>
+        <figure class="quote-card rounded-[1.75rem] bg-white/[0.06] p-[max(1.5rem,2.6vw)] ring-1 ring-white/10" data-reveal>
+          <span class="block font-serif text-[clamp(4rem,6vw,7rem)] leading-[0.6] text-gilt" aria-hidden="true">&ldquo;</span>
+          <blockquote class="mt-2 font-serif text-quote">From the beginning right through to the end Jeff ensured that we were part of the project and continually checked to confirm we were happy with the progress at various stages.</blockquote>
+          <figcaption class="mt-6 flex items-center gap-3 text-meta"><span class="h-px w-8 bg-gilt" aria-hidden="true"></span><span><span class="text-[#f3f1ea]">Caroline Otene</span> <span class="text-[#b9b9a0]">— Otene Residence</span></span></figcaption>
         </figure>
-        <figure data-reveal>
-          <span class="font-serif text-[clamp(3rem,5vw,6rem)] leading-none text-[#6b93c4]" aria-hidden="true">“</span>
-          <blockquote class="-mt-[0.3em] font-serif text-quote">From the beginning right through to the end Jeff ensured that we were part of the project and continually checked to confirm we were happy with the progress at various stages.</blockquote>
-          <figcaption class="mt-5 text-meta"><span class="text-ink">Caroline Otene</span> <span class="text-mute">— Otene Residence</span></figcaption>
-        </figure>
-        <figure data-reveal style="--d:150ms">
-          <span class="font-serif text-[clamp(3rem,5vw,6rem)] leading-none text-[#e2a72e]" aria-hidden="true">“</span>
-          <blockquote class="-mt-[0.3em] font-serif text-quote">Jeff’s meticulous documentation and thorough understanding of our gardens state meant that every decision was informed and purposeful.</blockquote>
-          <figcaption class="mt-5 text-meta"><span class="text-ink">Mihai Daian</span> <span class="text-mute">— Chairman, Oasis Villas Body Corporate</span></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Where we work -->
-    <section id="areas" class="mt-[max(6rem,14vw)] scroll-mt-24 px-[max(1rem,3vw)]">
-      <div class="grid gap-y-10 lg:grid-cols-3 lg:gap-x-[3vw]">
-        <div data-reveal>
-          <p class="flex items-center gap-3 text-meta text-mute"><span class="h-[6px] w-8 bg-[#93b89c]" aria-hidden="true"></span>Where we work</p>
-          <h2 class="mt-4 max-w-[12em] text-display">Gold Coast landscape architect, working across Australia</h2>
         </div>
-        <div class="grid gap-x-[3vw] gap-y-10 sm:grid-cols-2 lg:col-span-2" data-reveal style="--d:120ms">
-          <p class="font-serif text-lede text-body sm:col-span-2 max-w-[34em]">Our studio is on the Gold Coast, and most of our work is across South East Queensland and Northern New South Wales. We also take on projects interstate and overseas where our experience adds value.</p>
-          <div>
-            <h3 class="text-card">Gold Coast &amp; South East Queensland</h3>
-            <p class="mt-2 font-serif text-lede text-body">Robina, Surfers Paradise, Arundel, Burleigh Heads, Southport, Hope Island, Coolangatta, Tamborine, Brisbane — including Bardon, New Farm and Everton Park.</p>
-          </div>
-          <div>
-            <h3 class="text-card">Northern NSW, Australia &amp; overseas</h3>
-            <p class="mt-2 font-serif text-lede text-body">Tweed Heads, Casuarina Beach and the Northern Rivers, with project experience in Western Australia, China, Vietnam, Nepal, Korea, Bahrain and Qatar.</p>
-          </div>
+        <div class="grid gap-6 md:gap-[max(1.5rem,2.5vw)] md:pt-[max(5rem,9vw)]">
+        <figure class="quote-card is-solid rounded-[1.75rem] bg-sand p-[max(1.5rem,2.6vw)] text-ink" data-reveal style="--d:150ms">
+          <span class="block font-serif text-[clamp(4rem,6vw,7rem)] leading-[0.6] text-brass" aria-hidden="true">&ldquo;</span>
+          <blockquote class="mt-2 font-serif text-quote">Jeff is a lateral thinker and happy to work through multiple competing constraints and opportunities within a design, proposing options that are both exciting and achievable.</blockquote>
+          <figcaption class="mt-6 flex items-center gap-3 text-meta"><span class="h-px w-8 bg-brass" aria-hidden="true"></span><span><span class="text-ink">Matthew Young</span> <span class="text-body">— Founder &amp; Director, studio3eight</span></span></figcaption>
+        </figure>
+        <figure class="quote-card rounded-[1.75rem] bg-white/[0.06] p-[max(1.5rem,2.6vw)] ring-1 ring-white/10" data-reveal style="--d:150ms">
+          <span class="block font-serif text-[clamp(4rem,6vw,7rem)] leading-[0.6] text-gilt" aria-hidden="true">&ldquo;</span>
+          <blockquote class="mt-2 font-serif text-quote">Jeff&rsquo;s meticulous documentation and thorough understanding of our gardens state meant that every decision was informed and purposeful.</blockquote>
+          <figcaption class="mt-6 flex items-center gap-3 text-meta"><span class="h-px w-8 bg-gilt" aria-hidden="true"></span><span><span class="text-[#f3f1ea]">Mihai Daian</span> <span class="text-[#b9b9a0]">— Chairman, Oasis Villas Body Corporate</span></span></figcaption>
+        </figure>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
+    <!-- Where we work: two rows of place names drifting in opposite directions (decorative;
+         the same places are listed in the text below), then the details -->
+    <section id="areas" class="mt-[max(6rem,14vw)] scroll-mt-24">
+      <div class="grid gap-y-6 px-[max(1rem,3vw)] lg:grid-cols-12 lg:gap-x-[3vw]" data-reveal>
+        <div class="lg:col-span-5">
+          <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute"><span class="h-[6px] w-8 bg-[#b5b294]" aria-hidden="true"></span><span class="text-ink">07</span>Where we work</p>
+          <h2 class="mt-4 max-w-[12em] font-serif text-display">Gold Coast landscape architect, working across Australia</h2>
+        </div>
+        <p class="max-w-[34em] self-end text-lede text-body lg:col-span-7">Our studio is on the Gold Coast, and most of our work is across South East Queensland and Northern New South Wales. We also take on projects interstate and overseas where our experience adds value.</p>
+      </div>
+
+      <div class="marquee mt-[max(2.5rem,4vw)] overflow-hidden border-y border-rule py-[max(1rem,1.6vw)]" aria-hidden="true">
+        <div class="marquee-row">
+          <div class="marquee-set">
+            <span>Robina</span><i></i><span>Surfers Paradise</span><i></i><span>Burleigh Heads</span><i></i><span>Arundel</span><i></i><span>Southport</span><i></i><span>Hope Island</span><i></i><span>Coolangatta</span><i></i><span>Tamborine</span><i></i><span>Brisbane</span><i></i><span>New Farm</span><i></i><span>Bardon</span><i></i><span>Everton Park</span><i></i>
+          </div>
+          <div class="marquee-set">
+            <span>Robina</span><i></i><span>Surfers Paradise</span><i></i><span>Burleigh Heads</span><i></i><span>Arundel</span><i></i><span>Southport</span><i></i><span>Hope Island</span><i></i><span>Coolangatta</span><i></i><span>Tamborine</span><i></i><span>Brisbane</span><i></i><span>New Farm</span><i></i><span>Bardon</span><i></i><span>Everton Park</span><i></i>
+          </div>
+        </div>
+        <div class="marquee-row is-reverse mt-[max(0.4rem,0.6vw)]">
+          <div class="marquee-set">
+            <span>Tweed Heads</span><i></i><span>Casuarina Beach</span><i></i><span>Northern Rivers</span><i></i><span>Western Australia</span><i></i><span>China</span><i></i><span>Vietnam</span><i></i><span>Nepal</span><i></i><span>Korea</span><i></i><span>Bahrain</span><i></i><span>Qatar</span><i></i>
+          </div>
+          <div class="marquee-set">
+            <span>Tweed Heads</span><i></i><span>Casuarina Beach</span><i></i><span>Northern Rivers</span><i></i><span>Western Australia</span><i></i><span>China</span><i></i><span>Vietnam</span><i></i><span>Nepal</span><i></i><span>Korea</span><i></i><span>Bahrain</span><i></i><span>Qatar</span><i></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-[max(2.5rem,4vw)] grid gap-x-[3vw] gap-y-10 px-[max(1rem,3vw)] md:grid-cols-3" data-reveal>
+        <div>
+          <h3 class="font-serif text-card-lg">Gold Coast &amp; South East Queensland</h3>
+          <p class="mt-2 text-lede text-body">Robina, Surfers Paradise, Arundel, Burleigh Heads, Southport, Hope Island, Coolangatta, Tamborine, Brisbane — including Bardon, New Farm and Everton Park.</p>
+        </div>
+        <div>
+          <h3 class="font-serif text-card-lg">Northern NSW, Australia &amp; overseas</h3>
+          <p class="mt-2 text-lede text-body">Tweed Heads, Casuarina Beach and the Northern Rivers, with project experience in Western Australia, China, Vietnam, Nepal, Korea, Bahrain and Qatar.</p>
+        </div>
+        <div>
+          <h3 class="font-serif text-card-lg">Council experience</h3>
+          <p class="mt-2 text-lede text-body">We&rsquo;ve worked with almost all South East Queensland councils, councils across Perth and Sydney, and Tweed Shire Council in Murwillumbah — experience that helps landscape plans move smoothly through approval.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ: numbered questions you can search; the open one sits on a sand card and
+         opens smoothly (in browsers that support it) -->
     <section id="faq" class="mt-[max(6rem,14vw)] scroll-mt-24 px-[max(1rem,3vw)]">
       <div class="grid gap-y-10 lg:grid-cols-3 lg:gap-x-[3vw]">
         <div class="lg:sticky lg:top-28 lg:self-start" data-reveal>
-          <p class="flex items-center gap-3 text-meta text-mute"><span class="h-[6px] w-8 bg-[#bfa073]" aria-hidden="true"></span>FAQ</p>
-          <h2 class="mt-4 max-w-[12em] text-display">Questions about working with a landscape architect</h2>
+          <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute"><span class="h-[6px] w-8 bg-[#c1bb99]" aria-hidden="true"></span><span class="text-ink">08</span>FAQ</p>
+          <h2 class="mt-4 max-w-[12em] font-serif text-display">Questions about working with a landscape architect</h2>
+          <div class="relative mt-8 hidden max-w-[24rem] [.js_&]:block">
+            <label class="sr-only" for="faq-search">Search the questions</label>
+            <svg class="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-mute" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" /><path d="m13 13 5 5" /></svg>
+            <input id="faq-search" type="search" autocomplete="off" placeholder="Search the questions" class="w-full rounded-full border border-[#d6d2c4] bg-white/70 py-3 pl-11 pr-4 text-meta placeholder:text-mute focus:border-ink focus:outline-none" data-faq-search />
+          </div>
+          <p class="mt-3 hidden text-meta text-mute [.js_&]:block" data-faq-count aria-live="polite">10 questions</p>
+          <p class="mt-8 text-meta text-body">Still have a question? <a class="underline decoration-[#928c6b] decoration-2 underline-offset-[0.2em]" href="tel:+61432043608">Call Jeff on +61 432 043 608</a></p>
         </div>
-        <div class="border-b border-rule lg:col-span-2" data-reveal style="--d:120ms">
-          <details class="group border-t border-rule" open>
-            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-[max(1.25rem,1.6vw)] text-card-lg">
-              <h3>What does a landscape architect do?</h3>
-              <span class="mt-[0.35em] shrink-0 text-mute transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+        <div class="faq lg:col-span-2" data-reveal style="--d:120ms">
+          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item open>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">01</span>
+              <h3 class="flex-1 font-serif text-card-lg">What does a landscape architect do?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] font-serif text-lede text-body">A landscape architect plans and designs outdoor spaces — private gardens, residential estates, streetscapes, parks and commercial sites. We balance how the space will be used with the site’s soils, drainage, climate, planting, council requirements and budget, then document it so it can be priced and built properly.</p>
-          </details>
-          <details class="group border-t border-rule">
-            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-[max(1.25rem,1.6vw)] text-card-lg">
-              <h3>What is landscape project management?</h3>
-              <span class="mt-[0.35em] shrink-0 text-mute transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">A landscape architect plans and designs outdoor spaces — private gardens, residential estates, streetscapes, parks and commercial sites. We balance how the space will be used with the site’s soils, drainage, climate, planting, council requirements and budget, then document it so it can be priced and built properly.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">02</span>
+              <h3 class="flex-1 font-serif text-card-lg">What is landscape project management?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] font-serif text-lede text-body">It’s managing the landscape works on your behalf: preparing tender documents, selecting and coordinating contractors, keeping the programme and budget on track, inspecting the work, and handing over with a maintenance plan. It protects the design — and your investment — through construction.</p>
-          </details>
-          <details class="group border-t border-rule">
-            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-[max(1.25rem,1.6vw)] text-card-lg">
-              <h3>Do you design residential gardens, or only commercial projects?</h3>
-              <span class="mt-[0.35em] shrink-0 text-mute transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">It’s managing the landscape works on your behalf: preparing tender documents, selecting and coordinating contractors, keeping the programme and budget on track, inspecting the work, and managing the establishment and maintenance period through to final handover. It protects the design — and your investment — through construction.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">03</span>
+              <h3 class="flex-1 font-serif text-card-lg">What kinds of projects do you take on?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] font-serif text-lede text-body">Both. Our work ranges from private residences and body corporate grounds to townhouse developments, residential estates, hotels, town centres and urban precincts.</p>
-          </details>
-          <details class="group border-t border-rule">
-            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-[max(1.25rem,1.6vw)] text-card-lg">
-              <h3>How much does a landscape architect cost on the Gold Coast?</h3>
-              <span class="mt-[0.35em] shrink-0 text-mute transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">We’re general landscape architects rather than specialists in one sector, so we work across all project types — commercial and mixed-use developments, public spaces and streetscapes, residential estates and townhouses, hotels, body corporate grounds and private residences. Much of our work is landscape project management, and no project is too small.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">04</span>
+              <h3 class="flex-1 font-serif text-card-lg">Can you manage landscape works designed by another consultant?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] font-serif text-lede text-body">Fees depend on the size and complexity of the site and which services you need. After an initial conversation and site visit we provide a clear, fixed-fee proposal for each stage, so you know the cost before work begins.</p>
-          </details>
-          <details class="group border-t border-rule">
-            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-[max(1.25rem,1.6vw)] text-card-lg">
-              <h3>How long does landscape design take?</h3>
-              <span class="mt-[0.35em] shrink-0 text-mute transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Yes. Landscape project management can be engaged on its own — we can take an existing design and documentation through tender, contractor selection, construction and handover on behalf of developers, builders, architects and owners.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">05</span>
+              <h3 class="flex-1 font-serif text-card-lg">How much does a landscape architect cost on the Gold Coast?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] font-serif text-lede text-body">A residential concept design typically takes two to four weeks, with documentation to follow. Larger and commercial projects are programmed stage by stage, with timing agreed up front.</p>
-          </details>
-          <details class="group border-t border-rule">
-            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-[max(1.25rem,1.6vw)] text-card-lg">
-              <h3>Can you prepare landscape plans for council approval?</h3>
-              <span class="mt-[0.35em] shrink-0 text-mute transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Your first site inspection is free — there’s no charge for us to visit, look at the site and talk through what you need. Fees are then based on the scope of works, and we’ll set them out clearly before any work begins. There’s no minimum project size.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">06</span>
+              <h3 class="flex-1 font-serif text-card-lg">How long does landscape design take?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] font-serif text-lede text-body">Yes. We prepare landscape plans and reports for development applications, along with landscape design guidelines and visual impact assessments where they’re required.</p>
-          </details>
-          <details class="group border-t border-rule">
-            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-[max(1.25rem,1.6vw)] text-card-lg">
-              <h3>Do you design green walls and roof gardens?</h3>
-              <span class="mt-[0.35em] shrink-0 text-mute transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Typically four to six weeks, though it varies with site conditions. We’ll give you a realistic timeframe after the free site inspection, once we’ve seen what we’re working with.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">07</span>
+              <h3 class="flex-1 font-serif text-card-lg">Can you prepare landscape plans for council approval?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] font-serif text-lede text-body">Yes — green facades, green walls, roof gardens and podium landscapes. We work with your architect and engineer on structure, waterproofing and irrigation, and choose plants that suit the aspect, wind and maintenance budget.</p>
-          </details>
-          <details class="group border-t border-rule">
-            <summary class="flex cursor-pointer list-none items-start justify-between gap-6 py-[max(1.25rem,1.6vw)] text-card-lg">
-              <h3>Do you work outside the Gold Coast?</h3>
-              <span class="mt-[0.35em] shrink-0 text-mute transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Yes — for both development approvals (DA) and building approvals (BA). We’ve worked with almost every council in South East Queensland, as well as councils across Perth and Sydney and Tweed Shire Council in Murwillumbah, so we know what different councils look for. We also take on project administration with councils, and prepare landscape design guidelines and visual impact assessments where they’re required.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">08</span>
+              <h3 class="flex-1 font-serif text-card-lg">Do you manage the establishment and maintenance period?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] font-serif text-lede text-body">Yes. Most of our work is in South East Queensland and Northern New South Wales, and our experience extends across Australia and internationally.</p>
-          </details>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Yes. After construction we manage the landscape through its establishment and maintenance period to final handover. On private projects that’s typically a 12-week establishment period followed by 40 weeks of maintenance — 52 weeks in total. Council projects follow each council’s own approval conditions, which are often longer — up to 52 weeks of establishment plus 52 weeks of maintenance. Either way, we’re flexible about doing whatever the project needs.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">09</span>
+              <h3 class="flex-1 font-serif text-card-lg">Do you design green walls and roof gardens?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
+            </summary>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Yes — green facades, green walls, roof gardens and podium landscapes. We work with your architect and engineer on structure, waterproofing and irrigation, and choose plants that suit the aspect, wind and maintenance budget.</p>
+          </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
+            <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
+              <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">10</span>
+              <h3 class="flex-1 font-serif text-card-lg">Do you work outside the Gold Coast?</h3>
+              <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
+            </summary>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Yes. Most of our work is in South East Queensland and Northern New South Wales, and our experience extends across Australia and internationally.</p>
+          </details>          <p class="hidden py-8 text-lede text-body" data-faq-empty>No questions match that. <a class="underline decoration-[#928c6b] decoration-2 underline-offset-[0.2em]" href="tel:+61432043608">Call Jeff</a>; he&rsquo;s happy to answer it directly.</p>
         </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="mt-[max(6rem,14vw)] scroll-mt-24 px-[max(1rem,3vw)]">
+    <section id="contact" class="chapter mt-[max(6rem,14vw)] bg-forest px-[max(1.25rem,5vw)] py-[max(5rem,8vw)] text-[#efece2]" data-theme="dark">
       <div class="grid gap-y-10 lg:grid-cols-3 lg:gap-x-[3vw]" data-reveal>
         <div class="lg:col-span-2">
-          <p class="flex items-center gap-3 text-meta text-mute"><span class="h-[6px] w-8 bg-[#1f5c3a]" aria-hidden="true"></span>Contact</p>
-          <h2 class="mt-4 text-hero">Have a site in mind? Let’s talk.</h2>
-          <p class="mt-5 max-w-[30em] font-serif text-lede text-body">Whether it’s a garden renovation, a body corporate master plan or a commercial development, tell us about your site and we’ll explain how we can help.</p>
+          <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute-dark"><span class="h-[6px] w-8 bg-gilt" aria-hidden="true"></span><span class="text-gilt">09</span>Contact</p>
+          <h2 class="mt-4 font-serif text-hero">Have a site in mind? <span class="italic text-gilt">Let’s talk.</span></h2>
+          <p class="mt-5 max-w-[30em] text-lede text-on-dark">Whether it’s landscape works that need managing on a development, a public space, a body corporate master plan or a private garden, tell us about your project. Your first site inspection is free, with no obligation.</p>
         </div>
         <div class="flex flex-col items-start gap-3 self-end text-card-lg">
-          <a class="underline decoration-[#508d24] decoration-2 underline-offset-[0.2em]" href="tel:+61432043608">+61 432 043 608</a>
-          <a class="underline decoration-[#e2a72e] decoration-2 underline-offset-[0.2em]" href="mailto:admin@tci.land">admin@tci.land</a>
-          <a class="mt-3 inline-flex items-center gap-3 rounded-full bg-ink px-6 py-3 text-meta text-white transition-colors hover:bg-[#508d24]" href="contacts.html">Send an enquiry <span aria-hidden="true">→</span></a>
+          <a class="underline decoration-gilt decoration-2 underline-offset-[0.2em] hover:text-gilt" href="tel:+61432043608">+61 432 043 608</a>
+          <a class="underline decoration-gilt/60 decoration-2 underline-offset-[0.2em] hover:text-gilt" href="mailto:admin@tci.land">admin@tci.land</a>
+          <a class="mt-3 inline-flex items-center gap-3 rounded-full bg-gilt px-6 py-3 text-meta text-forest transition-colors hover:bg-white" href="contacts.html">Book a free site inspection <span aria-hidden="true">→</span></a>
         </div>
+      </div>
+      <div class="mt-[max(2.5rem,3.5vw)] border-t border-white/15 pt-6" data-reveal>
+        <p class="text-meta text-mute-dark">Start an enquiry about</p>
+        <ul class="mt-3 flex flex-wrap gap-2 text-meta">
+          <li><a class="block rounded-full border border-white/20 px-4 py-2 transition-colors hover:border-gilt hover:bg-gilt hover:text-forest" href="contacts.html?service=project-management">Landscape project management</a></li>
+          <li><a class="block rounded-full border border-white/20 px-4 py-2 transition-colors hover:border-gilt hover:bg-gilt hover:text-forest" href="contacts.html?service=master-planning">Master planning</a></li>
+          <li><a class="block rounded-full border border-white/20 px-4 py-2 transition-colors hover:border-gilt hover:bg-gilt hover:text-forest" href="contacts.html?service=urban">Urban &amp; public spaces</a></li>
+          <li><a class="block rounded-full border border-white/20 px-4 py-2 transition-colors hover:border-gilt hover:bg-gilt hover:text-forest" href="contacts.html?service=estates">Residential estates</a></li>
+          <li><a class="block rounded-full border border-white/20 px-4 py-2 transition-colors hover:border-gilt hover:bg-gilt hover:text-forest" href="contacts.html?service=podium">Podium &amp; building</a></li>
+          <li><a class="block rounded-full border border-white/20 px-4 py-2 transition-colors hover:border-gilt hover:bg-gilt hover:text-forest" href="contacts.html?service=private">Homes &amp; gardens</a></li>
+        </ul>
       </div>
     </section>
   </main>
@@ -596,22 +991,22 @@
     <div class="grid gap-12 pt-[max(2.5rem,2.6vw)] lg:grid-cols-3 lg:gap-x-[3vw]">
       <p class="font-serif text-foot lg:col-span-2 lg:max-w-[24em]">
         We provide practical design solutions for cost effective construction through
-        <a class="underline decoration-[#508d24] decoration-2 underline-offset-[0.18em]" href="#svc-project-management">Landscape Project Management</a>,
-        <a class="underline decoration-[#e2a72e] decoration-2 underline-offset-[0.18em]" href="#svc-landscape-architecture">Landscape Architecture</a>,
-        <a class="underline decoration-[#cf5a3c] decoration-2 underline-offset-[0.18em]" href="#svc-urban">Urban Landscape Design</a>,
-        <a class="underline decoration-[#6b93c4] decoration-2 underline-offset-[0.18em]" href="#svc-renovations">Landscape Renovations</a>,
-        <a class="underline decoration-[#93b89c] decoration-2 underline-offset-[0.18em]" href="#svc-green-walls">Green Facades and Walls</a>, and
-        <a class="underline decoration-[#7a5aa6] decoration-2 underline-offset-[0.18em]" href="#svc-roof-gardens">Roof Gardens</a>.
+        <a class="underline decoration-[#928c6b] decoration-2 underline-offset-[0.18em]" href="landscape-project-management.html">Landscape Project Management</a>,
+        <a class="underline decoration-[#b8a676] decoration-2 underline-offset-[0.18em]" href="master-planning.html">Master Planning &amp; Feasibility Studies</a>,
+        <a class="underline decoration-[#9c7c52] decoration-2 underline-offset-[0.18em]" href="urban-landscape-design.html">Urban Landscape Design &amp; Public Spaces</a>,
+        <a class="underline decoration-[#7d8462] decoration-2 underline-offset-[0.18em]" href="residential-estates.html">Residential Estates &amp; Developments</a>,
+        <a class="underline decoration-[#b5b294] decoration-2 underline-offset-[0.18em]" href="podium-building-landscapes.html">Podium, Building &amp; Hotel Landscapes</a>, and
+        <a class="underline decoration-[#5e5840] decoration-2 underline-offset-[0.18em]" href="private-residential.html">Private Residences &amp; Landscape Renovations</a>.
       </p>
       <div class="grid grid-cols-2 gap-x-[max(1.5rem,3vw)] text-meta leading-[2.2]">
         <ul>
-          <li><a class="underline decoration-1 underline-offset-4" href="about-us.html">About Us</a></li>
-          <li><a class="underline decoration-1 underline-offset-4" href="design-philosophy.html">Design Philosophy</a></li>
-          <li><a class="underline decoration-1 underline-offset-4" href="key-people.html">Key People</a></li>
-          <li><a class="underline decoration-1 underline-offset-4" href="portfolio.html">Portfolio</a></li>
+          <li><a class="underline decoration-1 underline-offset-4" href="#services">Services</a></li>
+          <li><a class="underline decoration-1 underline-offset-4" href="portfolio.html">Projects</a></li>
+          <li><a class="underline decoration-1 underline-offset-4" href="#jeff">Key People</a></li>
+          <li><a class="underline decoration-1 underline-offset-4" href="#testimonials">Testimonials</a></li>
         </ul>
         <ul>
-          <li><a class="underline decoration-1 underline-offset-4" href="testimonials.html">Testimonials</a></li>
+          <li><a class="underline decoration-1 underline-offset-4" href="#faq">FAQ</a></li>
           <li><a class="underline decoration-1 underline-offset-4" href="contacts.html">Contact</a></li>
           <li><a class="underline decoration-1 underline-offset-4" href="mailto:admin@tci.land">admin@tci.land</a></li>
           <li><a class="underline decoration-1 underline-offset-4" href="tel:+61432043608">+61 432 043 608</a></li>
@@ -620,30 +1015,22 @@
     </div>
 
     <div class="mt-[max(3rem,6vw)] flex items-start justify-between gap-6 text-meta">
-      <p>© <span data-year>2026</span> DynamIC1 – Terrene Craft International<br />The art of earth, across nations.</p>
+      <p>© <span data-year>2026</span> DynamIC1 – Terrene Craft International · ABN 93 580 564 044<br />The art of earth, across nations.</p>
       <p class="shrink-0">Gold Coast, Australia</p>
     </div>
 
-    <div class="mt-[max(2rem,3.4vw)] aspect-[264/66] overflow-hidden" aria-hidden="true">
-      <svg class="block h-auto w-full" viewBox="0 0 264 118">
-        <path class="logo-seg" stroke="#508d24" d="M0 9H40" />
-        <path class="logo-seg" stroke="#e2a72e" d="M40 9H80" />
-        <path class="logo-seg" stroke="#6b93c4" d="M40 17V59" />
-        <path class="logo-seg" stroke="#8b5a2b" d="M40 59V117" />
-        <g transform="translate(121 0)">
-          <path class="logo-seg" stroke="#1f5c3a" d="M86 9H58" />
-          <path class="logo-seg" stroke="#cf5a3c" d="M58 9A50 50 0 0 0 8 59" />
-          <path class="logo-seg" stroke="#93b89c" d="M8 59A50 50 0 0 0 58 109" />
-          <path class="logo-seg" stroke="#bfa073" d="M58 109H86" />
-        </g>
-        <g transform="translate(248 0)">
-          <path class="logo-seg" stroke="#7a5aa6" d="M8 1V59" />
-          <path class="logo-seg" stroke="#5d6a2b" d="M8 59V117" />
-        </g>
-      </svg>
+    <!-- The globe rising from the bottom edge of the page -->
+    <div class="mt-[max(2rem,3.4vw)] aspect-[1000/400] overflow-hidden" aria-hidden="true">
+      <img class="block h-auto w-full opacity-40" src="images/tci-globe-900.jpg" srcset="images/tci-globe-900.jpg 900w, images/tci-globe.jpg 1600w" sizes="94vw" width="1600" height="1246" alt="" loading="lazy" decoding="async" />
+    </div>
+    <div class="h-[4.5rem] lg:hidden" aria-hidden="true"></div>
+    <div class="fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t border-rule bg-paper/95 px-4 pb-[max(0.625rem,env(safe-area-inset-bottom))] pt-2.5 backdrop-blur lg:hidden">
+      <a class="flex flex-1 items-center justify-center gap-2 rounded-full border border-ink py-2.5 text-meta" href="tel:+61432043608"><span aria-hidden="true">☏</span> Call Jeff</a>
+      <a class="flex flex-[2] items-center justify-center rounded-full bg-ink py-2.5 text-meta text-white" href="contacts.html">Book a free site inspection</a>
     </div>
   </footer>
 
+  <script src="assets/nav.js"></script>
   <script>
     document.querySelector('[data-year]').textContent = new Date().getFullYear();
 
@@ -653,32 +1040,39 @@
       const clamp = (v) => Math.min(1, Math.max(0, v));
       const ease = (p) => p * p * (3 - 2 * p);
 
-      // Logo: drawn in on load, then each stroke retracts as you scroll past it,
-      // handing over to the small logo in the header.
+      // Globe logo: opens out on load (CSS), then a band of light sweeps across the
+      // brass. Scrolling dissolves it, handing over to the small logo in the header.
       const header = document.getElementById('site-header');
       const mini = document.getElementById('mini-logo');
       const logo = document.getElementById('logo');
-      const segs = [...logo.querySelectorAll('.logo-seg')];
-      let live = false;
+      const sheen = logo.querySelector('.logo-sheen');
 
       function renderLogo() {
         const end = logo.getBoundingClientRect().bottom + window.scrollY;
         const q = clamp(window.scrollY / (end * 0.85));
-        if (live && !still.matches) {
-          segs.forEach((s, i) => (s.style.strokeDashoffset = -ease(clamp((q - i * 0.05) / 0.5))));
+        if (!still.matches) {
+          const d = ease(clamp((q - 0.08) / 0.62));
+          logo.style.opacity = q > 0 ? 1 - d : '';
+          logo.style.transform = q > 0 ? `translateY(${d * 30}px) scale(${1 - d * 0.1})` : '';
+          logo.style.filter = d > 0.01 ? `blur(${d * 8}px)` : '';
         }
         mini.style.opacity = still.matches ? (q >= 1 ? 1 : 0) : clamp((q - 0.55) / 0.35);
+        if (+mini.style.opacity > 0.2) mini.classList.add('is-greet'); // spins in the first time it shows
         header.classList.toggle('is-stuck', window.scrollY > 8);
       }
 
-      function goLive() {
-        if (live) return;
-        live = true;
-        logo.classList.replace('logo-draw', 'logo-live');
-        renderLogo();
+      if (!still.matches) {
+        let lastSheen = 0;
+        const playSheen = () => {
+          if (performance.now() - lastSheen < 1600) return;
+          lastSheen = performance.now();
+          sheen.classList.remove('is-on');
+          void sheen.offsetWidth; // restart the animation
+          sheen.classList.add('is-on');
+        };
+        setTimeout(playSheen, 1700);
+        logo.addEventListener('mouseenter', playSheen);
       }
-      segs[segs.length - 1].addEventListener('animationend', goLive);
-      setTimeout(goLive, 2200);
 
       // Intro: "Terrene Craft International." starts as one centred line with the
       // slogan beneath it, then the words travel out to head their columns.
@@ -736,8 +1130,186 @@
       );
       document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
 
-      const render = () => { renderLogo(); renderIntro(); };
-      const update = () => { measure(); render(); };
+      // Page structure: dark chapters open out as they arrive, a brass line under the header
+      // tracks progress, and the rail + header nav show which section you're in
+      const chapters = [...document.querySelectorAll('.chapter')];
+      const darkBands = [...document.querySelectorAll('[data-theme="dark"]')];
+      const progress = document.getElementById('read-progress');
+      const rail = document.getElementById('rail');
+      const railLinks = [...rail.querySelectorAll('a')];
+      const sections = railLinks.map((a) => document.querySelector(a.getAttribute('href')));
+      const navLinks = [...header.querySelectorAll('nav a[href^="#"], nav [data-spy]')];
+
+      function renderStructure() {
+        const vh = window.innerHeight;
+        chapters.forEach((c) => {
+          const open = still.matches ? 1 : ease(clamp((vh - c.getBoundingClientRect().top) / (vh * 0.6)));
+          c.style.setProperty('--open', open.toFixed(3));
+        });
+        const room = document.documentElement.scrollHeight - vh;
+        progress.style.transform = `scaleX(${room > 0 ? clamp(window.scrollY / room) : 0})`;
+
+        let current = -1; // the last section whose top has passed 40% of the way down the screen
+        sections.forEach((s, i) => { if (s.getBoundingClientRect().top <= vh * 0.4) current = i; });
+        railLinks.forEach((a, i) => a.classList.toggle('is-current', i === current));
+        const hash = current >= 0 ? '#' + sections[current].id : '';
+        navLinks.forEach((a) => a.classList.toggle('is-here', (a.dataset.spy || a.getAttribute('href')) === hash));
+        rail.classList.toggle('is-shown', current >= 0);
+        rail.classList.toggle('on-dark', darkBands.some((c) => {
+          const r = c.getBoundingClientRect();
+          return r.top <= vh / 2 && r.bottom >= vh / 2;
+        }));
+      }
+
+      // Why TCI: the reason covering the middle of the screen is current, and the pinned
+      // frame, its caption and the step bar follow it. Each reason is most of a screen tall,
+      // so its image holds until you've scrolled well past it.
+      const whyItems = [...document.querySelectorAll('.why-item')];
+      const whyParts = ['.why-media figure', '.why-captions p'].map((q) => [...document.querySelectorAll(q)]);
+      const whySteps = [...document.querySelectorAll('.why-steps span')];
+      let whyNow = -1;
+      function renderWhy() {
+        let n = 0;
+        whyItems.forEach((el, i) => { if (el.getBoundingClientRect().top <= window.innerHeight / 2) n = i; });
+        if (n === whyNow) return;
+        whyNow = n;
+        [whyItems, ...whyParts].forEach((list) => list.forEach((el, i) => el.classList.toggle('is-current', i === n)));
+        whySteps.forEach((el, i) => el.classList.toggle('is-done', i <= n));
+      }
+      // Figures count up the first time they come into view
+      const countIo = new IntersectionObserver(
+        (entries) => entries.forEach((en) => {
+          if (!en.isIntersecting) return;
+          countIo.unobserve(en.target);
+          if (still.matches) return;
+          const el = en.target;
+          const to = +el.dataset.count, from = +el.dataset.from, suffix = el.dataset.suffix || '';
+          const t0 = performance.now();
+          const step = (now) => {
+            const p = clamp((now - t0) / 1500);
+            el.textContent = Math.round(from + (to - from) * (1 - Math.pow(1 - p, 3))) + suffix;
+            if (p < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+        }),
+        { threshold: 0.6 }
+      );
+      document.querySelectorAll('[data-count]').forEach((el) => countIo.observe(el));
+
+      // 01 Services: the row under the pointer or keyboard focus shows its preview
+      const svcRows = [...document.querySelectorAll('.svc-row')];
+      const svcPanes = [...document.querySelectorAll('.svc-pane')];
+      const setSvc = (n) => {
+        svcRows.forEach((r, i) => r.classList.toggle('is-current', i === n));
+        svcPanes.forEach((p, i) => p.classList.toggle('is-current', i === n));
+      };
+      svcRows.forEach((row, i) => {
+        row.addEventListener('mouseenter', () => { if (desktop.matches) setSvc(i); });
+        row.addEventListener('focusin', () => setSvc(i));
+      });
+      if (desktop.matches) setSvc(0);
+
+      // 02 Projects gallery: arrows, counter, progress line, arrow keys and mouse drag
+      const track = document.querySelector('[data-work-track]');
+      const cards = [...track.children];
+      const workPrev = document.querySelector('[data-work-prev]');
+      const workNext = document.querySelector('[data-work-next]');
+      const workCount = document.querySelector('[data-work-count]');
+      const workBar = document.querySelector('[data-work-progress]');
+      const pad2 = (n) => String(n).padStart(2, '0');
+      function renderWork() {
+        const max = track.scrollWidth - track.clientWidth;
+        const p = max > 0 ? clamp(track.scrollLeft / max) : 0;
+        workBar.style.transform = `scaleX(${p.toFixed(3)})`;
+        const edge = track.getBoundingClientRect().left + parseFloat(getComputedStyle(track).paddingLeft);
+        let n = 0, best = Infinity;
+        cards.forEach((c, i) => { const d = Math.abs(c.getBoundingClientRect().left - edge); if (d < best) { best = d; n = i; } });
+        if (p > 0.995) n = cards.length - 1;
+        workCount.textContent = `${pad2(n + 1)} / ${pad2(cards.length)}`;
+        workPrev.disabled = track.scrollLeft <= 2;
+        workNext.disabled = track.scrollLeft >= max - 2;
+      }
+      const stepWork = (dir) => {
+        const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+        track.scrollBy({ left: dir * (cards[0].offsetWidth + gap), behavior: still.matches ? 'auto' : 'smooth' });
+      };
+      workPrev.addEventListener('click', () => stepWork(-1));
+      workNext.addEventListener('click', () => stepWork(1));
+      track.addEventListener('scroll', () => requestAnimationFrame(renderWork), { passive: true });
+      track.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); stepWork(e.key === 'ArrowRight' ? 1 : -1); }
+      });
+      let drag = null;
+      const swallowClick = (e) => { e.preventDefault(); e.stopPropagation(); };
+      track.addEventListener('pointerdown', (e) => {
+        if (e.pointerType === 'mouse' && e.button === 0) drag = { x: e.clientX, left: track.scrollLeft, moved: false };
+      });
+      addEventListener('pointermove', (e) => {
+        if (!drag) return;
+        const dx = e.clientX - drag.x;
+        if (!drag.moved && Math.abs(dx) > 6) { drag.moved = true; track.classList.add('is-dragging'); }
+        if (drag.moved) track.scrollLeft = drag.left - dx;
+      });
+      addEventListener('pointerup', () => {
+        if (!drag) return;
+        const moved = drag.moved;
+        drag = null;
+        if (!moved) return;
+        track.classList.remove('is-dragging'); // snapping comes back on and settles on a card
+        track.addEventListener('click', swallowClick, { capture: true, once: true }); // a drag isn't a click
+        setTimeout(() => track.removeEventListener('click', swallowClick, { capture: true }), 0);
+      });
+
+      // 04 Process: the line draws as the timeline moves up the screen; each dot lights as it's reached
+      const proc = document.querySelector('[data-proc]');
+      const procRail = proc.querySelector('.proc-rail');
+      const procFill = proc.querySelector('[data-proc-fill]');
+      const procSteps = [...proc.querySelectorAll('.proc-step')];
+      const across = matchMedia('(min-width: 768px)');
+      function renderProc() {
+        const vh = window.innerHeight;
+        const rail = procRail.getBoundingClientRect();
+        const p = across.matches
+          ? clamp((vh * 0.85 - rail.top) / (vh * 0.45))                 // draws across as the row rises
+          : clamp((vh * 0.6 - rail.top) / Math.max(1, rail.height));    // follows your reading position down
+        procFill.style.setProperty('--p', p.toFixed(3));
+        procSteps.forEach((s) => {
+          const dot = s.querySelector('.proc-dot').getBoundingClientRect();
+          const at = across.matches
+            ? (dot.left + dot.width / 2 - rail.left) / Math.max(1, rail.width)
+            : (dot.top + dot.height / 2 - rail.top) / Math.max(1, rail.height);
+          s.classList.toggle('is-lit', p >= at - 0.002);
+        });
+      }
+
+      // 05 Key person: the portrait drifts a little against the scroll
+      const jeffPhoto = document.querySelector('.jeff-photo');
+      function renderJeff() {
+        if (still.matches) return;
+        const r = jeffPhoto.parentElement.getBoundingClientRect();
+        const c = Math.max(-1, Math.min(1, (r.top + r.height / 2 - window.innerHeight / 2) / window.innerHeight));
+        jeffPhoto.style.setProperty('--drift', `${(-c * 16).toFixed(1)}px`);
+      }
+
+      // 08 FAQ search: filters as you type; a few matches open so you can see why they matched
+      const faqSearch = document.querySelector('[data-faq-search]');
+      const faqItems = [...document.querySelectorAll('[data-faq-item]')];
+      const faqCount = document.querySelector('[data-faq-count]');
+      const faqEmpty = document.querySelector('[data-faq-empty]');
+      faqSearch.addEventListener('input', () => {
+        const words = faqSearch.value.toLowerCase().split(/\s+/).filter(Boolean);
+        const hits = faqItems.filter((d) => {
+          const hit = words.every((w) => d.textContent.toLowerCase().includes(w));
+          d.classList.toggle('is-hidden', !hit);
+          return hit;
+        });
+        if (words.length && hits.length <= 3) hits.forEach((d) => (d.open = true));
+        faqCount.textContent = words.length ? `${hits.length} of ${faqItems.length} questions` : `${faqItems.length} questions`;
+        faqEmpty.classList.toggle('hidden', hits.length > 0);
+      });
+
+      const render = () => { renderLogo(); renderIntro(); renderStructure(); renderWhy(); renderProc(); renderJeff(); };
+      const update = () => { measure(); render(); renderWork(); };
       // Keyboard users tabbing into a column get the open layout straight away
       intro.addEventListener('focusin', () => { if (!opened) { opened = true; update(); } });
       addEventListener('scroll', () => requestAnimationFrame(render), { passive: true });
