@@ -1,0 +1,241 @@
+{
+  "categories": [
+    {
+      "id": "project-management",
+      "slug": "landscape-project-management.html",
+      "name": "Landscape Project Management",
+      "nav": "Project Management",
+      "color": "#928c6b",
+      "kicker": "Core service",
+      "title": "Landscape Project Management Gold Coast | TCI",
+      "description": "Landscape project management on the Gold Coast and beyond: tender, contractors, budget control, DA and BA approvals and handover. Free site inspection.",
+      "intro": [
+        "Landscape project management is at the heart of our practice. We manage landscape works on your behalf from tender to final handover, so what gets built matches what was designed, on programme and on budget.",
+        "Director Jeffrey Allott has managed landscape delivery on projects from Gold Coast residential estates to new cities in Qatar and Bahrain, and holds a Diploma of Project Management alongside his landscape architecture qualifications. We manage the delivery of our own designs, or take a landscape designed by another consultant through to completion."
+      ],
+      "included": [
+        "Tender documents, tender assessment and contractor selection",
+        "Contractor coordination and site works administration",
+        "Programme, budget and cost claim control",
+        "Council liaison, DA and BA approvals and project administration",
+        "Site inspections, quality checks and materials review",
+        "The establishment and maintenance period through to final handover"
+      ]
+    },
+    {
+      "id": "master-planning",
+      "slug": "master-planning.html",
+      "name": "Master Planning & Feasibility Studies",
+      "nav": "Master Planning",
+      "color": "#b8a676",
+      "kicker": "Plan first",
+      "title": "Landscape Master Planning & Feasibility Studies | TCI",
+      "description": "Landscape master plans and feasibility studies for recreation precincts, foreshores, estates and industrial sites, in Australia and overseas.",
+      "intro": [
+        "Good projects start with a clear plan. We prepare landscape master plans and land use feasibility studies that test what a site can become before major money is spent, from lake foreshores and recreation precincts to industrial estates.",
+        "Each plan balances land use, access, overland flow, existing vegetation and the long-term cost of building and maintaining the landscape, and sets out a staged path that a client, council and community can follow."
+      ],
+      "included": [
+        "Site assessment and analysis",
+        "Land use concept plans and feasibility studies",
+        "Landscape master plans and staged development strategies",
+        "Community consultation and council liaison",
+        "Engineering and infrastructure coordination",
+        "Landscape design guidelines and visual impact assessments"
+      ]
+    },
+    {
+      "id": "urban",
+      "slug": "urban-landscape-design.html",
+      "name": "Urban Landscape Design & Public Spaces",
+      "nav": "Urban Design",
+      "color": "#9c7c52",
+      "kicker": "Streets, plazas & parks",
+      "title": "Urban Landscape Design, Streetscapes & Parks | TCI",
+      "description": "Urban landscape design for streetscapes, town centres, plazas, parks and foreshores that work for the people who use them and the councils who run them.",
+      "intro": [
+        "Streets, town centres, plazas, parks and foreshores carry the life of a place. We design public spaces that work for the people who use them and the councils who maintain them.",
+        "That means resolving traffic, parking and pedestrian movement, shade, drainage and overland flow, robust materials and planting that will thrive. Our urban design experience spans regional town centres in Western Australia, plazas in Shenzhen and new towns in the Middle East."
+      ],
+      "included": [
+        "Streetscape and town centre design",
+        "Plazas, parks, playgrounds and foreshores",
+        "Traffic, parking and pedestrian circulation",
+        "Overland flow and stormwater integration",
+        "Street tree and planting strategies",
+        "Furniture, materials and lighting coordination"
+      ]
+    },
+    {
+      "id": "estates",
+      "slug": "residential-estates.html",
+      "name": "Residential Estates & Developments",
+      "nav": "Residential Estates",
+      "color": "#7d8462",
+      "kicker": "For developers",
+      "title": "Residential Estate Landscape Architecture | TCI",
+      "description": "Landscape architecture for residential estates and townhouse developments: entry statements, streetscapes, parks, landscape intent and approvals.",
+      "intro": [
+        "From 81-lot housing estates to small-lot housing and rural residential subdivisions, we design estate landscapes that help sell a development on day one and stay manageable for years after.",
+        "We work closely with developers, architects and engineers on entry statements, streetscapes, parks and open space, screen planting and statements of landscape intent, and see them through council approval and construction."
+      ],
+      "included": [
+        "Estate entry statements and streetscapes",
+        "Parks and open space networks",
+        "Statements of landscape intent and rehabilitation zones",
+        "Small-lot and townhouse courtyard design",
+        "Council approvals (DA and BA) and documentation",
+        "Construction management and contract administration"
+      ]
+    },
+    {
+      "id": "podium",
+      "slug": "podium-building-landscapes.html",
+      "name": "Podium, Building & Hotel Landscapes",
+      "nav": "Podium & Building",
+      "color": "#b5b294",
+      "kicker": "Roof gardens, podiums & green walls",
+      "title": "Podium, Roof Garden & Green Wall Landscapes | TCI",
+      "description": "Podium courtyards, roof gardens, green walls and hotel landscapes designed around structure, waterproofing, wind and access for apartments and hotels.",
+      "intro": [
+        "Landscapes on and around buildings have to work harder: over structure, between towers, on rooftops and on tight, steep sites. We design podium courtyards, roof gardens, green walls and hotel landscapes around structural loads, waterproofing, drainage, wind and access.",
+        "The aim is always places people genuinely use. Projects range from affordable housing in Lismore to residential towers over commercial podiums and five-star hotel grounds in Zhangjiajie."
+      ],
+      "included": [
+        "Podium courtyards and communal open space",
+        "Roof gardens and roof terraces",
+        "Green walls and green facades",
+        "Hotel and resort landscapes",
+        "Coordination with architects and structural engineers",
+        "Planting selected for exposure, aspect and maintenance"
+      ]
+    },
+    {
+      "id": "private",
+      "slug": "private-residential.html",
+      "name": "Private Residences & Landscape Renovations",
+      "nav": "Residences & Renovations",
+      "color": "#5e5840",
+      "kicker": "No job too small",
+      "title": "Landscape Design & Renovations Gold Coast | TCI",
+      "description": "Landscape design and staged renovations for Gold Coast homes, body corporate grounds and rural properties. No job too small. Free site inspection.",
+      "intro": [
+        "No job is too small. We design landscapes for private homes and renovate tired gardens, body corporate grounds and rural properties, with the same rigour we bring to large projects.",
+        "Staged master plans let you improve a landscape over time, fix drainage and access problems properly, and cut long-term maintenance costs."
+      ],
+      "included": [
+        "Landscape master plans and concept designs for homes",
+        "Staged renovation plans for existing landscapes",
+        "Body corporate and residential complex grounds",
+        "Drainage, overland flow and level-change solutions",
+        "Planting design, materials selection and budget estimates",
+        "Construction documentation and management"
+      ]
+    }
+  ],
+  "projects": [
+    { "id": "hillsborough-green", "category": "project-management", "title": "Hillsborough Green Residential Estate", "location": "Arundel, Queensland", "country": "Australia", "status": "tci", "client": "Sincere International Group",
+      "summary": "Ongoing project and contract administration of estate works, including retaining walls to 23 of the estate’s 54 allotments, finalising the civil and landscape approvals with council, and engaging and managing the landscape maintenance contractors." },
+    { "id": "fox-hills", "category": "project-management", "title": "Fox Hills Streetscapes", "location": "Lusail City, Qatar", "country": "Qatar", "status": "contracted", "via": "Parsons International", "client": "Lusail Real Estate Development Company",
+      "summary": "Landscape construction services across 23 kilometres of streetscapes, the 7.5 km Priority and 15.5 km Balance packages, within Lusail City Phase 2, a new city for 200,000 residents north of Doha. Hard and soft works included pavements, street trees, massed planting and irrigation.",
+      "role": "Project management, project administration, tender process, contractor coordination and design review coordination." },
+    { "id": "lusail-waterfront", "category": "project-management", "title": "Waterfront & Al Kharaej Residential Precincts", "location": "Lusail City, Qatar", "country": "Qatar", "status": "contracted", "via": "Parsons International", "client": "Lusail Real Estate Development Company",
+      "summary": "Landscape design services for two residential precincts of Lusail City Phase 2: streetscapes, pocket parks, waterfront promenades, semi-private beaches, playgrounds and a skate park, with water features, shade structures and public amenity kiosks." },
+    { "id": "lusail-parks-utilities", "category": "project-management", "title": "Fox Hills Pocket Parks & Utility Compounds", "location": "Lusail City, Qatar", "country": "Qatar", "status": "contracted", "via": "Parsons International",
+      "summary": "Pocket parks and utility compound landscapes within the Fox Hills district of Lusail City Phase 2." },
+    { "id": "durrat-al-bahrain", "category": "project-management", "title": "Durrat Al Bahrain", "location": "Kingdom of Bahrain", "country": "Bahrain", "status": "contracted", "via": "WS Atkins", "client": "Durrat Khaleej Al Bahrain",
+      "summary": "Landscape site operations for a six-star residential estate at the south-eastern end of Bahrain: public realm pavements, street trees and massed planting, plazas, sports courts, playgrounds with shade structures, and irrigation works including an irrigation lagoon.",
+      "role": "Site works, project administration, contract administration and site works coordination." },
+
+    { "id": "tangshan", "category": "master-planning", "title": "Clean Energy Industrial Estate", "location": "Tangshan, China", "country": "China", "status": "tci",
+      "summary": "Land use planning, road layouts, infrastructure corridors and allotment planning for an environmental remediation project in a heavily polluted region, built around waste-to-energy systems that turn industrial waste into clean energy and clean water with zero carbon emissions." },
+    { "id": "sha-tin", "category": "master-planning", "title": "Waste to Energy Study, Sha Tin", "location": "Hong Kong SAR", "country": "China", "status": "tci",
+      "summary": "A land use concept master plan for turning the Sha Tin sewage treatment plant into a mixed-use urban precinct, using waste-to-energy technology on about a quarter of the site and freeing the rest for commercial, retail, residential and light industrial development." },
+    { "id": "yamba", "category": "master-planning", "title": "Water Sports Recreation Complex", "location": "Yamba, New South Wales", "country": "Australia", "status": "tci",
+      "summary": "A preliminary land use concept plan for a mixed-use feasibility study on a former aquaculture farm, weaving its canals and waterways into a master plan with short-stay accommodation, an aquatic fun park, a recreational fishing precinct and extractive industries." },
+    { "id": "nine-dragons-lake", "category": "master-planning", "title": "Nine Dragons Lake", "location": "Jiangning, Nanjing, China", "country": "China", "status": "tci", "client": "Power Land Group",
+      "summary": "A landscape master plan for the foreshore of a man-made lake, the main recreational focus of the Jiangning Development Zone, with quiet lakeside promontories and islands, event stages, playgrounds and a proposed cultural centre." },
+    { "id": "lake-ewlyamartup", "category": "master-planning", "title": "Lake Ewlyamartup Recreation Area", "location": "Katanning, Western Australia", "country": "Australia", "status": "contracted", "via": "Cardno (WA)", "client": "Shire of Katanning",
+      "summary": "A master plan for a recreation precinct beside a freshwater lake: a revised access road, separate parking for power boats and sail craft, barbecue and shade structures, a self-composting toilet, screen planting and rehabilitation of the lake-edge vegetation.",
+      "role": "Site assessment and analysis, concept design, community consultation, engineering coordination, site furniture selection and council liaison." },
+    { "id": "beresford-foreshore", "category": "master-planning", "title": "Beresford Foreshore Master Plan", "location": "Geraldton, Western Australia", "country": "Australia", "status": "contracted", "via": "Cardno (WA)", "client": "City of Greater Geraldton",
+      "summary": "Managed the master plan for the rejuvenation of Beresford Beach.",
+      "role": "Site assessment and analysis, concept design, community consultation, engineering coordination, site furniture selection and council liaison." },
+    { "id": "the-landing", "category": "master-planning", "title": "The Landing", "location": "Port Hedland, Western Australia", "country": "Australia", "status": "contracted",
+      "summary": "Landscape site plan for a development at Port Hedland." },
+
+    { "id": "aqua-mall", "category": "urban", "title": "Aqua Mall", "location": "Bien Hoa City, Vietnam", "country": "Vietnam", "status": "contracted", "client": "Nova Land",
+      "summary": "Led concept design, detailed design and documentation for all external works of a shopping and entertainment mall, resolving car and motorbike parking and vehicle circulation so they don’t conflict with people walking into the mall.",
+      "role": "Contracted Associate Director (Landscape)." },
+    { "id": "carnarvon", "category": "urban", "title": "Carnarvon Town Centre Upgrade", "location": "Carnarvon, Western Australia", "country": "Australia", "status": "contracted", "via": "Cardno (WA)", "client": "Shire of Carnarvon",
+      "summary": "A main street redevelopment that added town centre parking, made it easier for elderly and mobility-impaired people to get around, redesigned the overland flow path to end recurrent flooding, and kept the significant street trees." },
+    { "id": "bremer-bay", "category": "urban", "title": "Bremer Bay New Town Centre", "location": "Bremer Bay, Western Australia", "country": "Australia", "status": "contracted", "via": "Cardno (WA)", "client": "Shire of Jerramungup",
+      "summary": "A master plan for a new town centre: mixed residential and commercial, aged care and civic uses, road patterns, parking for vehicles towing trailers, overland flow, retained remnant vegetation and a materials palette drawn from local themes.",
+      "role": "Project manager and landscape design team lead." },
+    { "id": "shekou-world-plaza", "category": "urban", "title": "Shekou World Plaza", "location": "Shenzhen, China", "country": "China", "status": "contracted", "via": "Place Planning and Design",
+      "summary": "A new urban plaza in the heart of Shekou’s restaurant and entertainment strip, with al fresco dining, trees and massed planting, and a central space for performances and weekend markets.",
+      "role": "Lead landscape architect and project manager." },
+    { "id": "north-bahrain", "category": "urban", "title": "North Bahrain New Town", "location": "Kingdom of Bahrain", "country": "Bahrain", "status": "contracted", "via": "Dar Al Handasah", "client": "Housing and Urban Development Committee",
+      "summary": "Landscape concept and detailed design for a new town built across 17 new islands, each ringed by a continuous waterfront open space ranging from formal promenades and plazas to linear parks.",
+      "role": "Landscape core team leader." },
+    { "id": "the-entrance", "category": "urban", "title": "The Entrance Town Centre", "location": "The Entrance, New South Wales", "country": "Australia", "status": "confirm",
+      "summary": "Town centre public realm at The Entrance." },
+
+    { "id": "clarenza", "category": "estates", "title": "Centenary Road Estate", "location": "Clarenza, New South Wales", "country": "Australia", "status": "tci",
+      "summary": "A rural residential estate near Grafton: an entry landscape statement, screen planting to the Centenary Drive frontage and internal street planting, with different street trees marking the gully and ridge areas and a locally indigenous plant palette.",
+      "role": "Detailed design, construction documentation and landscape contract administration." },
+    { "id": "ziting-gardens", "category": "estates", "title": "Ziting Gardens Estate", "location": "Ningbo, China", "country": "China", "status": "tci",
+      "summary": "A mixed villa and townhouse development: streetscapes, an open space network, community and commercial centre spaces, and parks from intimate local parks to community parks, all designed to be obstacle-free for every age group." },
+    { "id": "epiq", "category": "estates", "title": "Epiq Small Lot Housing", "location": "Casuarina Beach, New South Wales", "country": "Australia", "status": "tci", "client": "Clarence Property Group",
+      "summary": "Courtyards that are both functional and attractive on very small lots, plus street trees and low planting fitted within the constraints of the internal drive court.",
+      "role": "Concept and detailed design, documentation, planting and materials selection, and construction budget estimates." },
+    { "id": "worley-drive", "category": "estates", "title": "Worley Drive Estate", "location": "Gilston, Queensland", "country": "Australia", "status": "tci", "client": "Greenpro Premiers",
+      "summary": "Landscape architecture for an 81-lot housing estate in Gilston.",
+      "role": "Concept and detailed design, construction documentation, and construction management and administration." },
+    { "id": "gilston-road", "category": "estates", "title": "450 Gilston Road", "location": "Gilston, Queensland", "country": "Australia", "status": "tci",
+      "summary": "A re-submitted Statement of Landscape Intent for a semi-rural residential estate, identifying rehabilitation zones across common property and public open space, street tree locations and lot screen planting, using locally indigenous plants." },
+    { "id": "vue-terraces", "category": "estates", "title": "Vue Terraces", "location": "Robina, Queensland", "country": "Australia", "status": "contracted",
+      "summary": "Townhouse development landscape in Robina on the Gold Coast." },
+
+    { "id": "orion-street", "category": "podium", "title": "Orion Street Apartments", "location": "Lismore, New South Wales", "country": "Australia", "status": "tci",
+      "summary": "An affordable housing project with pathways, communal areas with shade shelters and barbecues, turf and massed planting, using the “Big Scrub” native species of the Lismore region.",
+      "role": "Concept and detailed design, construction documentation and contract administration." },
+    { "id": "hua-man-yuan", "category": "podium", "title": "Hua Man Yuan Residential Complex", "location": "Bao’an, China", "country": "China", "status": "tci",
+      "summary": "Residential towers over a three-storey commercial podium. The courtyards and upper podium landscapes were designed as an extension of the architecture, based on how residents would actually use each space." },
+    { "id": "kingdom-of-flowers", "category": "podium", "title": "Kingdom of Flowers Estate", "location": "Chengdu, China", "country": "China", "status": "tci",
+      "summary": "A pedestrian-only central courtyard over a podium and basement car park, made up of smaller courts linked by a meandering water course, with flowering deciduous and evergreen planting." },
+    { "id": "elysium", "category": "podium", "title": "Elysium Townhouses", "location": "Everton Park, Queensland", "country": "Australia", "status": "tci", "client": "My Wealth Builders",
+      "summary": "Construction documentation, council approvals and contract administration across three packages, the rehabilitation zone, public realm and private household landscapes, including tendering and appointing the landscape contractor." },
+    { "id": "blue-shangri-la", "category": "podium", "title": "Blue Shangri-La Estate", "location": "Beihai, China", "country": "China", "status": "tci",
+      "summary": "A mixed high-rise and townhouse development centred on a meandering water course with passive recreation spaces and a pool and cabana, lined with feature flowering trees and a tropical planting palette." },
+    { "id": "wu-ling-yuan", "category": "podium", "title": "Wu Ling Yuan International Vacation Hotel", "location": "Zhangjiajie, China", "country": "China", "status": "tci",
+      "summary": "Landscape master plan, detailed design and documentation for a five-star hotel on a small, steep site, resolving guest and bus parking, emergency access, stormwater and erosion control, and sensitive retaining walls." },
+    { "id": "raine-square", "category": "podium", "title": "Level 21, Raine Square", "location": "Perth, Western Australia", "country": "Australia", "status": "contracted",
+      "summary": "Roof terrace landscape on level 21 of Raine Square." },
+    { "id": "cutters-landing", "category": "podium", "title": "Cutters Landing", "location": "New Farm, Queensland", "country": "Australia", "status": "confirm",
+      "summary": "Apartment building landscape in New Farm, Brisbane." },
+
+    { "id": "yin-residence", "category": "private", "title": "Yin Residence", "location": "Bundall, Queensland", "country": "Australia", "status": "tci",
+      "summary": "A landscape master plan for a new home: a sense of arrival, a complete path around the house with level changes resolved, and a planting design showcasing succulents, with screen hedges and vines to soften the boundaries." },
+    { "id": "owen-residence", "category": "private", "title": "Owen Residence", "location": "Casuarina, New South Wales", "country": "Australia", "status": "tci",
+      "summary": "A Balinese-style landscape upgrade for a coastal home, covering planting, privacy screens and entry paving, plus materials selection and a construction budget estimate." },
+    { "id": "koefman-residence", "category": "private", "title": "Koefman Residence", "location": "Hawthorne, Queensland", "country": "Australia", "status": "tci",
+      "summary": "A landscape concept design for a renovated 1920s Queenslander.",
+      "quote": "The outcome was to expectations, and above.", "quoteBy": "Alex Koefman" },
+    { "id": "kimble-residence", "category": "private", "title": "Kimble Residence", "location": "Bardon, Queensland", "country": "Australia", "status": "tci",
+      "summary": "Residential landscape design in Bardon, Brisbane." },
+    { "id": "wang-residence", "category": "private", "title": "Wang Residence", "location": "Shenzhen, China", "country": "China", "status": "tci",
+      "summary": "Private residence garden in Shenzhen." },
+    { "id": "stroud-residence", "category": "private", "title": "Stroud Residence", "location": "Nimbin, New South Wales", "country": "Australia", "status": "tci",
+      "summary": "Residential landscape design in Nimbin." },
+    { "id": "farleigh-residence", "category": "private", "title": "Farleigh Residence", "location": "Currumbin, Queensland", "country": "Australia", "status": "tci",
+      "summary": "Residential landscape design in Currumbin on the Gold Coast." },
+    { "id": "the-moorings", "category": "private", "title": "The Moorings on Cavill", "location": "Surfers Paradise, Queensland", "country": "Australia", "status": "tci",
+      "summary": "Design documentation and construction management to replace the timber stairs to the pool deck from the main lobby and barbecue area, working with the builders to improve both how they look and how they work." },
+    { "id": "oasis-villas", "category": "private", "title": "Oasis Villas", "location": "Runaway Bay, Queensland", "country": "Australia", "status": "tci", "client": "Body corporate",
+      "summary": "A master plan to guide the staged renovation of a residential complex’s landscape and deliver real savings in its operation and management: a site-wide concept, pavement upgrades, rationalised turf and planting, and a consistent planting strategy.",
+      "quote": "Jeff’s meticulous documentation and thorough understanding of our gardens state meant that every decision was informed and purposeful.", "quoteBy": "Mihai Daian, Chairman, Oasis Villas Body Corporate" },
+    { "id": "simpson-property", "category": "private", "title": "Simpson Property", "location": "Wongawallan, Queensland", "country": "Australia", "status": "tci",
+      "summary": "A master plan for the staged renovation of a rural residential property, focused on resolving critical overland flow and drainage problems." }
+  ]
+}
