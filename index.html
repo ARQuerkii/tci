@@ -200,7 +200,9 @@
     /* 07 Where we work: drifting rows of place names */
     .marquee-row { display: flex; width: max-content; animation: tci-drift 70s linear infinite; }
     .marquee-row.is-reverse { animation-direction: reverse; animation-duration: 80s; }
-    .marquee:hover .marquee-row { animation-play-state: paused; }
+    .marquee.is-paused .marquee-row { animation-play-state: paused; }
+    .marquee-toggle [data-icon-play], .marquee-toggle[aria-pressed="true"] [data-icon-pause] { display: none; }
+    .marquee-toggle[aria-pressed="true"] [data-icon-play] { display: inline; }
     .marquee-set { display: flex; align-items: center; flex-shrink: 0; }
     .marquee-set span { padding: 0 clamp(1rem, 2vw, 2.25rem); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.25rem, 5.5vw, 6rem); line-height: 1.15; white-space: nowrap; color: #24221b; }
     .marquee-row.is-reverse .marquee-set span { color: transparent; -webkit-text-stroke: 1px #928c6b; font-style: italic; }
@@ -218,9 +220,25 @@
     /* Section rail */
     .rail { opacity: 0; pointer-events: none; transition: opacity 0.4s ease; }
     .rail.is-shown { opacity: 1; pointer-events: auto; }
-    .rail ol { display: flex; flex-direction: column; align-items: flex-end; }
+    /* Where the rail shows (1280px and up), keep a clear lane for it down the right-hand side:
+       content stops at least 1.5rem short of the ticks. Backgrounds still run edge to edge. */
+    @media (min-width: 1280px) {
+      :root { --rail-lane: calc(max(0.5rem, 0.9vw) + 4.25rem); }
+      #intro, #services, #process, #jeff, #faq, #work > div:first-child, #areas > div[data-reveal] { padding-right: var(--rail-lane); }
+      #testimonials, #contact, #why > div { padding-right: max(5vw, var(--rail-lane)); }
+      .marquee-toggle { right: var(--rail-lane); }
+    }
+    /* Only the ticks take up room (and react to the mouse), so the rail never reaches over
+       the page's own buttons. Hovering the ticks, or tabbing to a link, opens the names on a
+       solid panel to their left. */
+    .rail ol { position: relative; display: flex; flex-direction: column; align-items: flex-end; }
+    .rail ol::before {
+      content: ""; position: absolute; z-index: -1; top: -0.6rem; bottom: -0.6rem; right: -0.5rem; width: 13.5rem;
+      border-radius: 1rem; background: rgba(247, 246, 242, 0.97); box-shadow: 0 18px 40px -18px rgba(36, 34, 27, 0.35);
+      opacity: 0; transform: translateX(8px); pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;
+    }
     .rail a {
-      display: flex; align-items: center; justify-content: flex-end; gap: 0.6rem; padding: 0.32rem 0;
+      position: relative; display: flex; align-items: center; justify-content: flex-end; width: calc(26px + 0.75rem); padding: 0.6rem 0;
       font: 400 0.7rem/1 "IBM Plex Mono", ui-monospace, monospace; letter-spacing: 0.12em; text-transform: uppercase;
       color: #24221b; transition: color 0.4s ease;
     }
@@ -228,19 +246,22 @@
     .rail a:hover .rail-tick { opacity: 0.8; }
     .rail a.is-current .rail-tick { width: 26px; opacity: 1; background: #928c6b; }
     .rail-label {
-      opacity: 0; transform: translateX(6px); white-space: nowrap; padding: 0.3rem 0.55rem; border-radius: 999px;
-      background: rgba(247, 246, 242, 0.94); transition: opacity 0.25s ease, transform 0.25s ease;
+      position: absolute; right: 100%; top: 50%; white-space: nowrap; padding: 0.3rem 0.4rem 0.3rem 0.6rem;
+      opacity: 0; transform: translate(6px, -50%); pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;
     }
-    .rail:hover .rail-label, .rail a:focus-visible .rail-label { opacity: 1; transform: none; }
+    .rail:hover ol::before, .rail:focus-within ol::before { opacity: 1; transform: none; pointer-events: auto; }
+    .rail:hover .rail-label, .rail:focus-within .rail-label { opacity: 1; transform: translate(0, -50%); pointer-events: auto; }
+    .rail a:hover .rail-label { text-decoration: underline; text-underline-offset: 0.3em; }
     .rail a.is-current .rail-label { color: #928c6b; }
     .rail.on-dark a { color: #efece2; }
     .rail.on-dark a.is-current .rail-tick { background: #cdbf8c; }
-    .rail.on-dark .rail-label { background: rgba(29, 32, 24, 0.94); }
+    .rail.on-dark ol::before { background: rgba(29, 32, 24, 0.96); }
     .rail.on-dark a.is-current .rail-label { color: #cdbf8c; }
     #read-progress { transition: transform 0.12s linear; }
 
     @media (prefers-reduced-motion: reduce) {
       .marquee-row, .jeff-badge-ring { animation: none; }
+      .marquee-toggle { display: none !important; }
       .jeff-photo { transform: none; }
       .svc-link::before, .svc-name, .svc-arrow, .svc-pane, .svc-pane img, .proc-dot, .quote-card, [data-work-progress] { transition: none !important; }
       .chapter { clip-path: none; }
@@ -283,7 +304,7 @@
             </div>
           </li>
           <!-- services-menu:end -->
-          <li><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white [&.is-here]:bg-ink [&.is-here]:text-white" href="#work">Projects</a></li>
+          <li><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white [&.is-here]:bg-ink [&.is-here]:text-white" href="portfolio.html" data-spy="#work">Projects</a></li>
           <li class="hidden md:block"><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white [&.is-here]:bg-ink [&.is-here]:text-white" href="#why">Why TCI</a></li>
           <li><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white [&.is-here]:bg-ink [&.is-here]:text-white" href="#faq">FAQ</a></li>
           <li><a class="block rounded-full px-[clamp(0.55rem,0.9vw,1rem)] py-1.5 transition-colors hover:bg-[#e9e5d8] aria-[current=page]:bg-ink aria-[current=page]:text-white" href="contacts.html">Contact</a></li>
@@ -474,7 +495,7 @@
               <p class="mt-4 text-lede text-body">Streetscapes, town centres, plazas, parks and foreshores designed for the people who use them and the councils who maintain them: shade, movement, planting and robust materials working together.</p>
             </div>
             <div class="svc-pane [grid-area:1/1]" style="--c:#7d8462">
-              <div class="overflow-hidden bg-[#efebdf]"><img class="aspect-[4/3] w-full object-cover" src="images/projects/worley-drive-1.jpg" width="800" height="620" loading="lazy" alt="" /></div>
+              <div class="overflow-hidden bg-[#efebdf]"><img class="aspect-[4/3] w-full object-cover" src="images/projects/worley-drive-1.jpg" width="727" height="620" loading="lazy" alt="" /></div>
               <p class="mt-3 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-mute">Worley Drive Estate &middot; Gilston, Qld</p>
               <p class="mt-4 text-lede text-body">Entry statements, streetscapes, parks and statements of landscape intent for housing estates, small-lot housing and townhouse developments, taken through council approval and construction.</p>
             </div>
@@ -600,39 +621,39 @@
         </div>
 
         <div class="mt-[max(3rem,6vw)] grid lg:grid-cols-12 lg:gap-x-[4vw]">
-          <ol class="lg:col-span-6" data-why-list>
-            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+          <ol class="lg:col-span-6 lg:pb-[30vh]" data-why-list>
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[70vh] lg:flex-col lg:justify-center">
               <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/gilston-road-1.jpg" width="1045" height="800" loading="lazy" alt="Colour statement of landscape intent for 450 Gilston Road, with open space, planting zones and a legend" /></figure>
               <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">01</span>
               <h3 class="mt-4 font-serif text-display">Designed for the whole life of the landscape</h3>
               <p class="mt-4 max-w-[30em] text-lede text-on-dark">We reverse-engineer every design from how it will be built, used and maintained, so materials, planting and irrigation still perform years after handover, not just on opening day.</p>
             </li>
-            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[70vh] lg:flex-col lg:justify-center">
               <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/yin-residence-1.jpg" width="839" height="660" loading="lazy" alt="Landscape plan for the Yin Residence with numbered planting and materials notes" /></figure>
               <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">02</span>
               <h3 class="mt-4 font-serif text-display">Practical, cost effective construction</h3>
               <p class="mt-4 max-w-[30em] text-lede text-on-dark">Good design has to be buildable. We provide practical design solutions for cost effective construction, with budget front of mind from the first sketch to the final invoice.</p>
             </li>
-            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[70vh] lg:flex-col lg:justify-center">
               <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/hillsborough-green-1.jpg" width="814" height="543" loading="lazy" alt="A new road and street lights through the Hillsborough Green estate during construction" /></figure>
               <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">03</span>
               <h3 class="mt-4 font-serif text-display">Project management at the core</h3>
               <p class="mt-4 max-w-[30em] text-lede text-on-dark">Managing landscape works is what we do best. Director Jeffrey Allott leads every project, coordinating contractors, programme and budget, and is on site to make sure what&rsquo;s built matches what was designed.</p>
             </li>
-            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[70vh] lg:flex-col lg:justify-center">
               <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/wu-ling-yuan-1.jpg" width="839" height="556" loading="lazy" alt="Render of the Wu Ling Yuan hotel gardens, with ponds and planting beneath forested mountains" /></figure>
               <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">04</span>
               <h3 class="mt-4 font-serif text-display">Local studio, international experience</h3>
               <p class="mt-4 max-w-[30em] text-lede text-on-dark">Gold Coast based, with experience shaped by projects across Australia, Asia and the Middle East, from private gardens to new cities.</p>
             </li>
-            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+            <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[70vh] lg:flex-col lg:justify-center">
               <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/koefman-residence-1.jpg" width="800" height="600" loading="lazy" alt="Landscape plan for the Koefman Residence with markers keyed to a planting and works schedule" /></figure>
               <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">05</span>
               <h3 class="mt-4 font-serif text-display">A free site inspection</h3>
               <p class="mt-4 max-w-[30em] text-lede text-on-dark">We&rsquo;ll visit your site at no charge to look at it properly and talk through what you need. We&rsquo;d rather win your project on the quality of our thinking than charge you to hear it.</p>
               <a class="mt-6 inline-flex items-center gap-3 self-start rounded-full bg-gilt px-5 py-2.5 text-meta text-forest transition-colors hover:bg-white" href="contacts.html">Book a free site inspection <span aria-hidden="true">&rarr;</span></a>
             </li>
-            <li class="why-item border-y border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[85vh] lg:flex-col lg:justify-center">
+            <li class="why-item border-y border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[70vh] lg:flex-col lg:justify-center">
               <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-contain" src="images/projects/the-moorings-2.jpg" width="768" height="800" loading="lazy" alt="Before and after photos of a renovated timber garden stair at The Moorings on Cavill" /></figure>
               <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">06</span>
               <h3 class="mt-4 font-serif text-display">No job too small, no problem too hard</h3>
@@ -824,7 +845,9 @@
         <p class="max-w-[34em] self-end text-lede text-body lg:col-span-7">Our studio is on the Gold Coast, and most of our work is across South East Queensland and Northern New South Wales. We also take on projects interstate and overseas where our experience adds value.</p>
       </div>
 
-      <div class="marquee mt-[max(2.5rem,4vw)] overflow-hidden border-y border-rule py-[max(1rem,1.6vw)]" aria-hidden="true">
+      <div class="relative mt-[max(2.5rem,4vw)]">
+      <div class="marquee overflow-hidden border-y border-rule py-[max(1rem,1.6vw)]" data-marquee>
+        <div aria-hidden="true">
         <div class="marquee-row">
           <div class="marquee-set">
             <span>Robina</span><i></i><span>Surfers Paradise</span><i></i><span>Burleigh Heads</span><i></i><span>Arundel</span><i></i><span>Southport</span><i></i><span>Hope Island</span><i></i><span>Coolangatta</span><i></i><span>Tamborine</span><i></i><span>Brisbane</span><i></i><span>New Farm</span><i></i><span>Bardon</span><i></i><span>Everton Park</span><i></i>
@@ -841,6 +864,9 @@
             <span>Tweed Heads</span><i></i><span>Casuarina Beach</span><i></i><span>Northern Rivers</span><i></i><span>Western Australia</span><i></i><span>China</span><i></i><span>Vietnam</span><i></i><span>Nepal</span><i></i><span>Korea</span><i></i><span>Bahrain</span><i></i><span>Qatar</span><i></i>
           </div>
         </div>
+        </div>
+      </div>
+        <button type="button" class="marquee-toggle absolute bottom-0 right-[max(1rem,3vw)] z-10 hidden translate-y-1/2 items-center gap-2 rounded-full border border-rule bg-paper px-3.5 py-1.5 font-mono text-[0.72rem] uppercase tracking-[0.12em] text-body shadow-sm transition-colors hover:border-ink hover:text-ink [.js_&]:inline-flex" aria-pressed="false" data-marquee-toggle><svg class="h-3 w-3" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><g data-icon-pause><rect x="2.5" y="2" width="3" height="10" rx="0.6" /><rect x="8.5" y="2" width="3" height="10" rx="0.6" /></g><path data-icon-play d="M3.5 2.2v9.6L12 7z" /></svg><span data-marquee-label>Pause</span><span class="sr-only"> the moving place names</span></button>
       </div>
 
       <div class="mt-[max(2.5rem,4vw)] grid gap-x-[3vw] gap-y-10 px-[max(1rem,3vw)] md:grid-cols-3" data-reveal>
@@ -1306,6 +1332,16 @@
         if (words.length && hits.length <= 3) hits.forEach((d) => (d.open = true));
         faqCount.textContent = words.length ? `${hits.length} of ${faqItems.length} questions` : `${faqItems.length} questions`;
         faqEmpty.classList.toggle('hidden', hits.length > 0);
+      });
+
+      // Where we work: the moving place names keep going under the mouse; the button stops them
+      const marquee = document.querySelector('[data-marquee]');
+      const marqueeBtn = document.querySelector('[data-marquee-toggle]');
+      marqueeBtn?.addEventListener('click', () => {
+        const paused = marqueeBtn.getAttribute('aria-pressed') !== 'true';
+        marquee.classList.toggle('is-paused', paused);
+        marqueeBtn.setAttribute('aria-pressed', String(paused));
+        marqueeBtn.querySelector('[data-marquee-label]').textContent = paused ? 'Play' : 'Pause';
       });
 
       const render = () => { renderLogo(); renderIntro(); renderStructure(); renderWhy(); renderProc(); renderJeff(); };
