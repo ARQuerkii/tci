@@ -19,21 +19,92 @@
   );
   document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
 
-  // Project galleries: previous / next buttons step through each project's images
+  // Project galleries: a slideshow that moves on every 5 seconds while it's on screen.
+  // Pause / play button, previous / next buttons; tabbing into it holds it still.
+  // Only the first image comes with the page: each next image is fetched while the current
+  // one is showing, so a page with many galleries loads no more than one image per gallery.
+  // No autoplay for people who ask for reduced motion or data saving (they can press play).
+  const DELAY = 5000;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
+  const imgOf = (slide) => (slide.tagName === 'IMG' ? slide : slide.querySelector('img'));
+  const fetchSlide = (slide) => {
+    const img = imgOf(slide);
+    if (img?.dataset.src) {
+      img.loading = 'eager';
+      img.src = img.dataset.src;
+      img.removeAttribute('data-src');
+    }
+    return img;
+  };
+  const ready = (img) => !img || (img.complete && img.naturalWidth > 1);
+
   document.querySelectorAll('[data-gallery]').forEach((gallery) => {
     const slides = [...gallery.querySelectorAll('[data-slide]')];
+    if (slides.length < 2) return;
     const counter = gallery.querySelector('[data-counter]');
+    const playBtn = gallery.querySelector('[data-play]');
+    const timer = gallery.querySelector('[data-timer]');
+    const name = playBtn?.getAttribute('aria-label').replace(/^Pause slideshow of /, '') || 'project';
     let index = 0;
+    let paused = calm;      // the visitor's choice (button)
+    let held = false;       // hover or keyboard focus
+    let visible = false;
+    let clock;
+
+    const running = () => !paused && !held && visible && !document.hidden;
+    const restartBar = () => {
+      if (!timer) return;
+      timer.classList.remove('is-running');
+      void timer.offsetWidth; // restart the CSS animation
+      if (running()) timer.classList.add('is-running');
+    };
+    const schedule = () => {
+      clearTimeout(clock);
+      gallery.classList.toggle('is-paused', !running());
+      if (!running()) return;
+      clock = setTimeout(tick, DELAY);
+    };
     const show = (i) => {
       index = (i + slides.length) % slides.length;
-      slides.forEach((s, n) => {
-        s.classList.toggle('is-current', n === index);
-        if (n === index) (s.tagName === 'IMG' ? s : s.querySelector('img')).loading = 'eager';
-      });
+      fetchSlide(slides[index]);
+      slides.forEach((s, n) => s.classList.toggle('is-current', n === index));
       if (counter) counter.textContent = `${index + 1} / ${slides.length}`;
+      fetchSlide(slides[(index + 1) % slides.length]); // get the next one ready
+      restartBar();
+      schedule();
     };
+    // Move on only once the next image has arrived; on a slow connection, wait for it
+    const tick = () => {
+      const next = fetchSlide(slides[(index + 1) % slides.length]);
+      if (ready(next)) return show(index + 1);
+      const go = () => running() && show(index + 1);
+      next.addEventListener('load', go, { once: true });
+      next.addEventListener('error', go, { once: true });
+    };
+    const setPaused = (value) => {
+      paused = value;
+      playBtn?.setAttribute('aria-label', `${paused ? 'Play' : 'Pause'} slideshow of ${name}`);
+      playBtn?.classList.toggle('is-paused', paused);
+      restartBar();
+      schedule();
+    };
+
+    playBtn?.addEventListener('click', () => setPaused(!paused));
     gallery.querySelector('[data-prev]')?.addEventListener('click', () => show(index - 1));
     gallery.querySelector('[data-next]')?.addEventListener('click', () => show(index + 1));
+    const hold = (value) => { held = value; restartBar(); schedule(); };
+    // Keyboard focus only: a mouse click on next shouldn't leave the slideshow stopped
+    gallery.addEventListener('focusin', (e) => { if (e.target.matches(':focus-visible')) hold(true); });
+    gallery.addEventListener('focusout', (e) => { if (!gallery.contains(e.relatedTarget)) hold(false); });
+    document.addEventListener('visibilitychange', () => { restartBar(); schedule(); });
+
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      if (visible) fetchSlide(slides[(index + 1) % slides.length]);
+      restartBar();
+      schedule();
+    }, { threshold: 0.5 }).observe(gallery);
+    setPaused(paused);
   });
 
   // Portfolio filter: category and TCI / contracted chips
@@ -50,7 +121,12 @@
     chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === value)));
     if (count) count.textContent = `${shown} project${shown === 1 ? '' : 's'}`;
   };
-  chips.forEach((chip) => chip.addEventListener('click', () => applyFilter(chip.dataset.filter)));
+  chips.forEach((chip) => chip.addEventListener('click', () => {
+    applyFilter(chip.dataset.filter);
+    // Keep the filter in the address so coming back from a project page keeps it
+    const hash = chip.dataset.filter === 'all' ? '' : `#${chip.dataset.filter}`;
+    history.replaceState(history.state, '', location.pathname + location.search + hash);
+  }));
   if (chips.length) {
     const fromHash = location.hash.slice(1);
     applyFilter(chips.some((c) => c.dataset.filter === fromHash) ? fromHash : 'all');
