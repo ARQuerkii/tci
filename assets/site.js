@@ -107,6 +107,17 @@
     setPaused(paused);
   });
 
+  // Interview clips (About / Design philosophy): one plays at a time, and a clip pauses
+  // once it's scrolled well out of view
+  const clips = [...document.querySelectorAll('video[data-interview]')];
+  clips.forEach((v) => v.addEventListener('play', () => clips.forEach((o) => { if (o !== v) o.pause(); })));
+  if (clips.length) {
+    const clipIo = new IntersectionObserver((entries) => entries.forEach((en) => {
+      if (!en.isIntersecting) en.target.pause();
+    }), { threshold: 0 });
+    clips.forEach((v) => clipIo.observe(v));
+  }
+
   // Portfolio filter: category and TCI / contracted chips
   const chips = [...document.querySelectorAll('[data-filter]')];
   const projects = [...document.querySelectorAll('[data-project]')];
