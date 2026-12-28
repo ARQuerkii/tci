@@ -130,7 +130,8 @@
       if (match) shown++;
     });
     chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === value)));
-    if (count) count.textContent = `${shown} project${shown === 1 ? '' : 's'}`;
+    // No total for the unfiltered view: the portfolio is a selection, not a complete list
+    if (count) count.textContent = value === 'all' ? '' : `${shown} project${shown === 1 ? '' : 's'}`;
   };
   chips.forEach((chip) => chip.addEventListener('click', () => {
     applyFilter(chip.dataset.filter);
@@ -158,7 +159,6 @@
     const steps = [...form.querySelectorAll('[data-step]')];
     const stepCount = form.querySelector('[data-step-count]');
     const progress = form.querySelector('[data-progress-bar]');
-    const back = form.querySelector('[data-back]');
     const fields = (step) => [...step.querySelectorAll('input, textarea')].filter((el) => !el.closest('[aria-hidden="true"]'));
     const isValid = (step) => fields(step).every((el) => el.checkValidity());
     const report = (step) => fields(step).every((el) => el.checkValidity() || (el.reportValidity(), false));
@@ -171,11 +171,11 @@
       if (btn) btn.firstChild.textContent = step.querySelector('input:checked') ? 'Next ' : 'Skip ';
     };
     const show = (i, focus = true) => {
+      clearTimeout(autoTimer); // pressing Back right after an answer cancels the move on
       current = Math.max(0, Math.min(steps.length - 1, i));
       steps.forEach((s, n) => s.classList.toggle('is-active', n === current));
       stepCount.textContent = `Step ${current + 1} of ${steps.length}`;
       progress.style.width = `${((current + 1) / steps.length) * 100}%`;
-      back.style.visibility = current ? 'visible' : 'hidden';
       label(steps[current]);
       if (!focus) return;
       steps[current].focus({ preventScroll: true });
