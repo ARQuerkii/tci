@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Landscape Architect Gold Coast | Terrene Craft International</title>
-  <meta name="description" content="Gold Coast landscape architecture and landscape project management since 1998, from tender to handover on projects of any size. Free site inspection." />
+  <meta name="description" content="Gold Coast landscape architecture and landscape project management since 1998, from tender to handover on projects of any size." />
   <link rel="canonical" href="https://www.tci.land/" />
   <!-- DRAFT: noindex until launch. Set $live = $true in _build/build-pages.ps1 and re-run. -->
   <meta name="robots" content="noindex, nofollow" />
@@ -332,10 +332,13 @@
 
     <!-- Terrene / Craft / International -->
     <section id="intro" aria-label="Terrene Craft International" class="relative mt-[max(2rem,2vw)] grid gap-y-12 px-[max(1rem,3vw)] md:grid-cols-2 md:gap-x-[5vw] lg:grid-cols-3 lg:gap-x-[3vw]">
+      <!-- The full name, for screens that don't get the desktop scroll intro (phones, tablets, reduced motion).
+           On desktop the three words below start out as this line, so it is hidden there. -->
+      <p class="-mb-8 text-center font-serif text-[clamp(2.5rem,11.5vw,5rem)] leading-[1.08] tracking-[-0.02em] md:col-span-2 md:text-[clamp(3rem,6.4vw,5rem)] lg:col-span-3 lg:motion-safe:hidden"><span class="load-fade" style="--t:1.7s">Terrene Craft <br class="md:hidden" />International</span></p>
       <p class="intro-slogan text-center font-serif text-gloss italic text-body md:col-span-2 lg:col-span-3"><span class="load-fade" style="--t:2.05s">The art of earth, across nations.</span></p>
 
-      <article>
-        <h2 class="font-serif text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:0">Terrene</span></span></h2>
+      <article class="border-t border-rule pt-8 lg:border-t-0 lg:pt-0">
+        <h2 class="font-serif text-display lg:text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:0">Terrene</span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">adj.</span><i>of earth</i></p>
           <p class="mt-[max(1rem,1.4vw)] max-w-[19em] text-lede text-body">A boutique studio offering sustainable, integrated, bespoke landscape project management and landscape architectural services — imaginative but practical solutions on every kind of site, built to each client’s use expectations and budget.</p>
@@ -350,8 +353,8 @@
         </div>
       </article>
 
-      <article>
-        <h2 class="font-serif text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:1">Craft</span></span></h2>
+      <article class="border-t border-rule pt-8 lg:border-t-0 lg:pt-0">
+        <h2 class="font-serif text-display lg:text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:1">Craft</span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">n.</span><i>art</i></p>
           <p class="mt-[max(1rem,1.4vw)] max-w-[19em] text-lede text-body">We start with the end in mind. By “reverse engineering” each design, operational and maintenance requirements, materials selection, sustainability and construction techniques are built into the total design process — bespoke solutions that are cost effective to build and manage, and aesthetic in form.</p>
@@ -365,8 +368,8 @@
         </div>
       </article>
 
-      <article class="md:col-span-2 lg:col-span-1">
-        <h2 class="font-serif text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:2">International.</span></span></h2>
+      <article class="border-t border-rule pt-8 lg:border-t-0 lg:pt-0 md:col-span-2 lg:col-span-1">
+        <h2 class="font-serif text-display lg:text-hero"><span data-word class="inline-block overflow-hidden pb-[0.08em] align-bottom"><span class="rise" style="--w:2">International<span class="hidden lg:inline">.</span></span></span></h2>
         <div data-body class="mt-[max(0.75rem,1.4vw)]">
           <p class="font-serif text-gloss"><span class="mr-2 align-[0.15em] font-sans text-meta not-italic text-mute">adj.</span><i>across nations</i></p>
           <p class="mt-[max(1rem,1.4vw)] max-w-[19em] text-lede text-body">Established in 1998 and based on the Gold Coast since 2017, our practice is built on lessons learned across project work in Australia, China, Nepal, Korea, Vietnam, Bahrain and Qatar.</p>
@@ -457,7 +460,7 @@
           <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute"><span class="h-[6px] w-8 bg-[#b8a676]" aria-hidden="true"></span><span class="text-ink">02</span>Projects</p>
           <h2 id="work-title" class="mt-4 font-serif text-display">Selected landscape projects</h2>
         </div>
-        <a class="group inline-flex items-center gap-2 text-meta text-ink underline decoration-1 underline-offset-4 hover:decoration-2" href="portfolio.html">View all 42 projects <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span></a>
+        <a class="group inline-flex items-center gap-2 text-meta text-ink underline decoration-1 underline-offset-4 hover:decoration-2" href="portfolio.html">View select projects <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span></a>
       </div>
 
       <ul class="mt-[max(2rem,3vw)] grid gap-x-[max(1rem,1.5vw)] gap-y-[max(2rem,2.5vw)] sm:grid-cols-2 lg:grid-cols-3">
@@ -513,9 +516,9 @@
         </li>
         <li>
           <a class="work-card group flex h-full min-h-[14rem] flex-col justify-between bg-[#6f6a4e] p-[max(1.5rem,2vw)] text-white transition-colors hover:bg-ink" href="portfolio.html">
-            <span class="font-mono text-[0.75rem] uppercase tracking-[0.14em] text-white/85">Full portfolio</span>
+            <span class="font-mono text-[0.75rem] uppercase tracking-[0.14em] text-white/85">Portfolio</span>
             <span>
-              <span class="block font-serif text-[clamp(1.75rem,2.6vw,3rem)] leading-[1.1]">See all 42 projects</span>
+              <span class="block font-serif text-[clamp(1.75rem,2.6vw,3rem)] leading-[1.1]">View select projects</span>
               <span class="mt-3 block text-meta text-white/90">Filter by service, or show only TCI projects or contracted roles.</span>
               <span class="mt-4 inline-block text-[1.75rem] transition-transform group-hover:translate-x-2" aria-hidden="true">&rarr;</span>
             </span>
@@ -568,8 +571,8 @@
             <li class="why-item border-t border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[70vh] lg:flex-col lg:justify-center">
               <figure class="mb-7 bg-[#f3f0e6] p-2 lg:hidden"><img class="aspect-[4/3] w-full object-cover" src="images/projects/hillsborough-green-1.jpg" width="814" height="543" loading="lazy" alt="On site at the Hillsborough Green estate, looking across cleared allotments and a new road" /></figure>
               <span class="why-num block font-serif text-[clamp(3.25rem,5.5vw,6.5rem)] leading-none" aria-hidden="true">05</span>
-              <h3 class="mt-4 font-serif text-display">A free site inspection</h3>
-              <p class="mt-4 max-w-[30em] text-lede text-on-dark">We&rsquo;ll visit your site at no charge to look at it properly and talk through what you need. We&rsquo;d rather win your project on the quality of our thinking than charge you to hear it.</p>
+              <h3 class="mt-4 font-serif text-display">It starts on your site</h3>
+              <p class="mt-4 max-w-[30em] text-lede text-on-dark">Before anything is drawn, we visit your site to look at it properly and talk through what you need. Good design comes from understanding the ground it sits on.</p>
               <a class="mt-6 inline-flex items-center gap-3 self-start rounded-full bg-gilt px-5 py-2.5 text-meta text-forest transition-colors hover:bg-white" href="contacts.html">Get in touch <span aria-hidden="true">&rarr;</span></a>
             </li>
             <li class="why-item border-y border-white/15 py-[max(2.5rem,3vw)] lg:flex lg:min-h-[70vh] lg:flex-col lg:justify-center">
@@ -639,8 +642,8 @@
         <ol class="grid gap-y-12 md:grid-cols-5 md:gap-x-[2vw]">
         <li class="proc-step relative pl-16 md:pl-0 md:pt-20">
           <span class="proc-dot" aria-hidden="true">01</span>
-          <h3 class="font-serif text-card-lg">Free site inspection &amp; brief</h3>
-          <p class="mt-2 text-lede text-body">We start with a free site inspection to understand how you&rsquo;ll use the space, your budget, and the site&rsquo;s soils, drainage, aspect and planning controls.</p>
+          <h3 class="font-serif text-card-lg">Site inspection &amp; brief</h3>
+          <p class="mt-2 text-lede text-body">We start with a site inspection to understand how you&rsquo;ll use the space, your budget, and the site&rsquo;s soils, drainage, aspect and planning controls.</p>
         </li>
         <li class="proc-step relative pl-16 md:pl-0 md:pt-20">
           <span class="proc-dot" aria-hidden="true">02</span>
@@ -845,14 +848,14 @@
               <h3 class="flex-1 font-serif text-card-lg">How much does a landscape architect cost on the Gold Coast?</h3>
               <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Your first site inspection is free — there’s no charge for us to visit, look at the site and talk through what you need. Fees are then based on the scope of works, and we’ll set them out clearly before any work begins. There’s no minimum project size.</p>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Fees are based on the scope of works, and we’ll set them out clearly before any work begins. There’s no minimum project size.</p>
           </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
             <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
               <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">06</span>
               <h3 class="flex-1 font-serif text-card-lg">How long does landscape design take?</h3>
               <span class="mt-[0.1em] grid h-9 w-9 shrink-0 place-items-center rounded-full border border-[#d6d2c4] text-[1.25rem] leading-none text-mute transition duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white" aria-hidden="true">+</span>
             </summary>
-            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Typically four to six weeks, though it varies with site conditions. We’ll give you a realistic timeframe after the free site inspection, once we’ve seen what we’re working with.</p>
+            <p class="max-w-[38em] pb-[max(1.5rem,2vw)] pl-11 text-lede text-body md:pl-[3.75rem]">Typically four to six weeks, though it varies with site conditions. We’ll give you a realistic timeframe after the site inspection, once we’ve seen what we’re working with.</p>
           </details>          <details class="faq-item group border-b border-rule px-3 transition-colors duration-300 open:rounded-2xl open:border-transparent open:bg-sand md:px-6" data-faq-item>
             <summary class="flex cursor-pointer list-none items-start gap-4 py-[max(1.25rem,1.6vw)] md:gap-6">
               <span class="mt-[0.4em] w-7 shrink-0 font-mono text-meta text-mute md:w-9">07</span>
@@ -892,7 +895,7 @@
         <div class="lg:col-span-2">
           <p class="flex items-center gap-3 font-mono text-[clamp(0.75rem,1vw,1.125rem)] uppercase tracking-[0.14em] text-mute-dark"><span class="h-[6px] w-8 bg-gilt" aria-hidden="true"></span><span class="text-gilt">09</span>Contact</p>
           <h2 class="mt-4 font-serif text-hero">Have a site in mind? <span class="italic text-gilt">Let’s talk.</span></h2>
-          <p class="mt-5 max-w-[30em] text-lede text-on-dark">Whether it’s landscape works that need managing on a development, a public space, a body corporate master plan or a private garden, tell us about your project. We reply within one business day, and your first site inspection is free, with no obligation.</p>
+          <p class="mt-5 max-w-[30em] text-lede text-on-dark">Whether it’s landscape works that need managing on a development, a public space, a body corporate master plan or a private garden, tell us about your project. We reply within one business day, and no job is too small.</p>
         </div>
         <div class="flex flex-col items-start gap-3 self-end text-card-lg">
           <a class="underline decoration-gilt decoration-2 underline-offset-[0.2em] hover:text-gilt" href="tel:+61432043608">+61 432 043 608</a>
