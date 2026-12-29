@@ -20,7 +20,7 @@ TCI manages landscape works from tender to handover and designs landscapes that 
 
 ## Projects
 
-- [Project portfolio](https://www.tci.land/portfolio.html): a selection of projects in Australia, China, Vietnam, Bahrain and Qatar, each marked as a TCI commission or a contracted role with another firm. Each project has its own page, e.g. https://www.tci.land/project-hillsborough-green.html.
+- [Project portfolio](https://www.tci.land/portfolio.html): a selection of projects in Australia, China, Vietnam, Bahrain and Qatar, each marked as a TCI commission or a contracted role with another firm. Each project has its own page, e.g. https://www.tci.land/project-parkwood-childcare.html.
 
 ## Contact
 
